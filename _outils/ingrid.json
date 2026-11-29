@@ -161,189 +161,6 @@
  ],
  "items": [
   {
-   "id": "p00",
-   "date": "2026-11-18",
-   "label": "Mercredi 18 nov.",
-   "type": "Carrousel",
-   "title": "Black November",
-   "media": [
-    "/home/claude/ingrid/v2/carrousels/BN-1.jpg",
-    "/home/claude/ingrid/v2/carrousels/BN-2.jpg",
-    "/home/claude/ingrid/v2/carrousels/BN-3.jpg",
-    "/home/claude/ingrid/v2/carrousels/BN-4.jpg",
-    "/home/claude/ingrid/v2/carrousels/BN-5.jpg",
-    "/home/claude/ingrid/v2/carrousels/BN-6.jpg",
-    "/home/claude/ingrid/v2/carrousels/BN-7.jpg"
-   ],
-   "caption": "🖤 BLACK NOVEMBER 🖤\nTous les vendredis de novembre, je vous fais profiter de prix doux sur mes accompagnements.\n👉 Il reste 2 vendredis : le 20 et le 27 novembre. La réduction s'applique aux achats faits ces jours-là.\nFaites glisser pour voir toutes les offres ➡️\nUne question, un doute sur le soin qui vous correspond ? Écrivez-moi INFO en message privé ou appelez-moi au 06 48 12 27 14 💌\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
-  },
-  {
-   "id": "p01",
-   "date": "2026-11-19",
-   "label": "Jeudi 19 nov.",
-   "type": "Reel",
-   "title": "Est-ce que ça marche vraiment",
-   "media": [
-    "/home/claude/ingrid/light/p01.mp4"
-   ],
-   "caption": "« Est-ce que ça marche vraiment ? » 🤔\nC'est LA question qu'on me pose. Et je préfère vous répondre franchement : il n'y a pas de méthode miracle.\nMon métier, depuis 12 ans : aider les femmes à se sentir plus légères, dans leur corps comme dans leur tête, sans régime privatif et avec un vrai suivi. Mon rôle, c'est de vous soutenir et de vous donner les bons outils. Le vôtre, c'est de vous impliquer. Et ensemble, on avance 🌿\nVous vous posez la question ? Écrivez-moi INFO en message privé, je vous réponds avec plaisir.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p01.jpg"
-  },
-  {
-   "id": "p02",
-   "date": "2026-11-20",
-   "label": "Vendredi 20 nov.",
-   "type": "Reel",
-   "title": "C'est vendredi",
-   "media": [
-    "/home/claude/ingrid/light/p02.mp4"
-   ],
-   "caption": "🖤 C'est aujourd'hui ! Jusqu'à -30 % sur mes accompagnements, pour tout achat fait ce vendredi 20 novembre.\nProchain et dernier vendredi : le 27 👀\nÉcrivez INFO en message privé ou appelez-moi au 06 48 12 27 14.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p02.jpg"
-  },
-  {
-   "id": "p03",
-   "date": "2026-11-23",
-   "label": "Lundi 23 nov.",
-   "type": "Reel",
-   "title": "Votre petit-déjeuner",
-   "media": [
-    "/home/claude/ingrid/light/p03.mp4"
-   ],
-   "caption": "Le petit-déjeuner, c'est la base de votre journée ☀️\nUn petit-déj très sucré, c'est souvent un coup de fatigue en milieu de matinée. Un petit-déj avec des protéines, c'est une énergie plus stable jusqu'au déjeuner.\nQuelques idées : des œufs, du fromage blanc, quelques amandes, un fruit de saison.\nEnregistrez la vidéo pour vous en souvenir demain matin 📌 Et si vous voulez qu'on regarde votre alimentation ensemble, écrivez-moi INFO.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p03.jpg"
-  },
-  {
-   "id": "p04",
-   "date": "2026-11-25",
-   "label": "Mercredi 25 nov.",
-   "type": "Reel",
-   "title": "La luxopuncture sans détour",
-   "media": [
-    "/home/claude/ingrid/light/p04.mp4"
-   ],
-   "caption": "La luxopuncture, sans détour 💡\nPas de miracle, pas d'aiguille, mais un vrai accompagnement, séance après séance.\nEnregistrez cette vidéo pour la retrouver 📌 Une question ? Écrivez INFO en message privé.\nRappel : Black November, dernier vendredi le 27 novembre !\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p04.jpg"
-  },
-  {
-   "id": "p05",
-   "date": "2026-11-27",
-   "label": "Vendredi 27 nov.",
-   "type": "Reel",
-   "title": "Dernier vendredi",
-   "media": [
-    "/home/claude/ingrid/light/p05.mp4"
-   ],
-   "caption": "🖤 DERNIER VENDREDI du Black November !\nAujourd'hui seulement : jusqu'à -30 % sur mes accompagnements, et la pressothérapie à 200 € les 8 séances, pour une sensation de jambes légères.\nÉcrivez INFO ou appelez-moi au 06 48 12 27 14 avant ce soir.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p05.jpg"
-  },
-  {
-   "id": "p06",
-   "date": "2026-11-30",
-   "label": "Lundi 30 nov.",
-   "type": "Reel",
-   "title": "Retrouver la paix intérieure",
-   "media": [
-    "/home/claude/ingrid/light/p06.mp4"
-   ],
-   "caption": "Le bien-être intérieur, c'est un chemin 🌿\nOn ne chasse pas le négatif d'un coup : on ajoute un peu de positif chaque jour, goutte après goutte.\nC'est ce que je vous propose en séance d'EFT ou de magnétisme, au cabinet ou à distance.\nVous traversez une période chargée ? Écrivez-moi INFO.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p06.jpg"
-  },
-  {
-   "id": "p07",
-   "date": "2026-12-02",
-   "label": "Mercredi 2 déc.",
-   "type": "Carrousel",
-   "title": "Vos envies vous parlent",
-   "media": [
-    "/home/claude/ingrid/v2/carrousels/ENVIES-1.jpg",
-    "/home/claude/ingrid/v2/carrousels/ENVIES-2.jpg",
-    "/home/claude/ingrid/v2/carrousels/ENVIES-3.jpg",
-    "/home/claude/ingrid/v2/carrousels/ENVIES-4.jpg",
-    "/home/claude/ingrid/v2/carrousels/ENVIES-5.jpg",
-    "/home/claude/ingrid/v2/carrousels/ENVIES-6.jpg"
-   ],
-   "caption": "Et si vos envies avaient quelque chose à vous dire ? 🍫🧂\nPlutôt que de culpabiliser, on cherche à comprendre. C'est ce que je fais avec vous en accompagnement.\nLaquelle est la vôtre ? Dites-le-moi en commentaire 👇\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
-  },
-  {
-   "id": "p08",
-   "date": "2026-12-04",
-   "label": "Vendredi 4 déc.",
-   "type": "Reel",
-   "title": "Votre première séance",
-   "media": [
-    "/home/claude/ingrid/light/p08.mp4"
-   ],
-   "caption": "Vous hésitez à franchir le pas ? Voici comment ça se passe, étape par étape 🌿\nPas de jugement, pas de pression : on prend le temps.\nÉcrivez INFO en message privé pour en parler.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p08.jpg"
-  },
-  {
-   "id": "p09",
-   "date": "2026-12-07",
-   "label": "Lundi 7 déc.",
-   "type": "Reel",
-   "title": "3 erreurs à la ménopause",
-   "media": [
-    "/home/claude/ingrid/light/p09.mp4"
-   ],
-   "caption": "La ménopause, ce n'est pas le moment de se priver 🌿\n1. Manger trop peu : souvent plus de fatigue et de fringales.\n2. Oublier les protéines : elles aident à rester rassasiée.\n3. Négliger le sommeil et le stress : ils comptent autant que l'assiette.\nJ'accompagne les femmes à cette étape, avec des conseils simples et, si vous le souhaitez, une cure de luxopuncture pour les bouffées de chaleur.\nÉcrivez-moi INFO pour en parler.\nAccompagnement bien-être, ne remplace pas un suivi médical.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur #menopause",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p09.jpg"
-  },
-  {
-   "id": "p10",
-   "date": "2026-12-09",
-   "label": "Mercredi 9 déc.",
-   "type": "Carrousel",
-   "title": "Avis clients",
-   "media": [
-    "/home/claude/ingrid/v2/carrousels/AVIS-1.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-2.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-3.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-4.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-5.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-6.jpg"
-   ],
-   "caption": "Ils m'ont fait confiance 🌿\nÀ votre tour ? Écrivez INFO en message privé.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
-  },
-  {
-   "id": "p11",
-   "date": "2026-12-11",
-   "label": "Vendredi 11 déc.",
-   "type": "Carrousel",
-   "title": "Carte cadeau",
-   "media": [
-    "/home/claude/ingrid/v2/carrousels/CADEAU-1.jpg",
-    "/home/claude/ingrid/v2/carrousels/CADEAU-2.jpg",
-    "/home/claude/ingrid/v2/carrousels/CADEAU-3.jpg"
-   ],
-   "caption": "Une idée cadeau qui fait vraiment du bien ? 🎁\nOffrez une carte cadeau : massage relaxation, soin énergétique, luxopuncture… La personne choisit le soin qui lui fait du bien.\nÉcrivez-moi INFO pour la commander.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
-  },
-  {
-   "id": "p12",
-   "date": "2026-12-14",
-   "label": "Lundi 14 déc.",
-   "type": "Reel",
-   "title": "EFT et magnétisme à distance",
-   "media": [
-    "/home/claude/ingrid/light/p12.mp4"
-   ],
-   "caption": "Pas besoin d'habiter à côté pour être accompagné(e) 🌍\nEFT et magnétisme : je vous accompagne aussi à distance.\nÉcrivez INFO pour en savoir plus.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p12.jpg"
-  },
-  {
    "id": "s00",
    "date": "2026-11-16",
    "label": "Lundi 16 nov.",
@@ -379,6 +196,24 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
+   "id": "p00",
+   "date": "2026-11-18",
+   "label": "Mercredi 18 nov.",
+   "type": "Carrousel",
+   "title": "Black November",
+   "media": [
+    "/home/claude/ingrid/v2/carrousels/BN-1.jpg",
+    "/home/claude/ingrid/v2/carrousels/BN-2.jpg",
+    "/home/claude/ingrid/v2/carrousels/BN-3.jpg",
+    "/home/claude/ingrid/v2/carrousels/BN-4.jpg",
+    "/home/claude/ingrid/v2/carrousels/BN-5.jpg",
+    "/home/claude/ingrid/v2/carrousels/BN-6.jpg",
+    "/home/claude/ingrid/v2/carrousels/BN-7.jpg"
+   ],
+   "caption": "🖤 BLACK NOVEMBER 🖤\nTous les vendredis de novembre, je vous fais profiter de prix doux sur mes accompagnements.\n👉 Il reste 2 vendredis : le 20 et le 27 novembre. La réduction s'applique aux achats faits ces jours-là.\nFaites glisser pour voir toutes les offres ➡️\nUne question, un doute sur le soin qui vous correspond ? Écrivez-moi INFO en message privé ou appelez-moi au 06 48 12 27 14 💌\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
+  },
+  {
    "id": "s01",
    "date": "2026-11-18",
    "label": "Mercredi 18 nov.",
@@ -403,6 +238,60 @@
     }
    ],
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
+  },
+  {
+   "id": "l00",
+   "date": "2026-11-19",
+   "label": "Jeudi 19 nov. · ta nouvelle identité",
+   "type": "Logo",
+   "title": "Ton nouveau logo",
+   "media": [
+    "/home/claude/ingrid/v3/logo/Logo_A_or_sur_vert_tendre.jpg",
+    "/home/claude/ingrid/v3/logo/Logo_B_or_sur_ivoire.jpg",
+    "/home/claude/ingrid/v3/logo/Logo_C_ivoire_sur_sauge.jpg",
+    "/home/claude/ingrid/v3/profil/Photo_de_profil.jpg"
+   ],
+   "caption": "",
+   "tip": "Rien à publier ici : ce sont tes logos. A (or sur vert tendre) = ton logo principal. C (ivoire sur sauge) = ta version foncée pour certaines stories. Enregistre-les dans ta galerie avec le bouton ci-dessous. Pour une imprimeuse (cartes, enseigne), demande-moi les fichiers vectoriels : je te les envoie."
+  },
+  {
+   "id": "p00b",
+   "date": "2026-11-19",
+   "label": "Jeudi 19 nov. · dès que possible",
+   "type": "Reel",
+   "title": "Black November : petite précision",
+   "media": [
+    "/home/claude/livraison/Ingrid_BlackNovember_precision_sous-titres.mp4"
+   ],
+   "cover": "/home/claude/livraison/posters/ingrid_bn_precision.jpg",
+   "caption": "Petite précision sur mon Black November 🖤\nLes achats des soins en promo se font uniquement les vendredis : il en reste 2, le 20 et le 27 novembre.\nLes séances, elles, se programment ensuite sur les autres jours de la semaine, selon vos disponibilités et les miennes.\nÉcrivez-moi en message pour réserver 💛\n\n#blacknovember #energeticienne #troyes #aube #luxopuncture #bienetre",
+   "tip": "Ta vidéo, avec les sous-titres qui défilent. Ajoute une musique très douce (volume bas) ou pas de musique, et partage-la en story."
+  },
+  {
+   "id": "p01",
+   "date": "2026-11-19",
+   "label": "Jeudi 19 nov.",
+   "type": "Reel",
+   "title": "Est-ce que ça marche vraiment",
+   "media": [
+    "/home/claude/ingrid/light/p01.mp4"
+   ],
+   "caption": "« Est-ce que ça marche vraiment ? » 🤔\nC'est LA question qu'on me pose. Et je préfère vous répondre franchement : il n'y a pas de méthode miracle.\nMon métier, depuis 12 ans : aider les femmes à se sentir plus légères, dans leur corps comme dans leur tête, sans régime privatif et avec un vrai suivi. Mon rôle, c'est de vous soutenir et de vous donner les bons outils. Le vôtre, c'est de vous impliquer. Et ensemble, on avance 🌿\nVous vous posez la question ? Écrivez-moi INFO en message privé, je vous réponds avec plaisir.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p01.jpg"
+  },
+  {
+   "id": "p02",
+   "date": "2026-11-20",
+   "label": "Vendredi 20 nov.",
+   "type": "Reel",
+   "title": "C'est vendredi",
+   "media": [
+    "/home/claude/ingrid/light/p02.mp4"
+   ],
+   "caption": "🖤 C'est aujourd'hui ! Jusqu'à -30 % sur mes accompagnements, pour tout achat fait ce vendredi 20 novembre.\nProchain et dernier vendredi : le 27 👀\nÉcrivez INFO en message privé ou appelez-moi au 06 48 12 27 14.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p02.jpg"
   },
   {
    "id": "s02",
@@ -441,6 +330,19 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
+   "id": "p01b",
+   "date": "2026-11-21",
+   "label": "Samedi 21 nov.",
+   "type": "Reel",
+   "title": "Visite guidée du cabinet",
+   "media": [
+    "/home/claude/livraison/Ingrid_Reel_Visite_du_cabinet_v3.mp4"
+   ],
+   "cover": "/home/claude/livraison/posters/ingrid_cabinet.jpg",
+   "caption": "Bienvenue dans mon cabinet 🌿\nLe circuit a été pensé comme ça : en salle d’attente, on dépose toutes ses énergies… et on récupère les bonnes dans la salle Sérénité. Puis place à la détente dans la salle Cocon.\nVenir ici, c’est enfin prendre le temps de prendre soin de vous. Mon rôle ? Vous accompagner à respecter cette promesse que vous vous êtes faite 💛\n📍 Saint-Parres-aux-Tertres\nÉcrivez « INFO » en message pour prendre rendez-vous\n\n#energeticienne #luxopuncture #magnetisme #bienetre #troyes #aube #saintparresauxtertres",
+   "tip": "🎵 Ajoute une musique douce depuis Instagram au moment de publier. Partage ensuite le reel en story, avant tes 7 stories « Le cabinet »."
+  },
+  {
    "id": "s03",
    "date": "2026-11-21",
    "label": "Samedi 21 nov.",
@@ -471,6 +373,19 @@
     }
    ],
    "tip": "Publie les 7 stories dans l’ordre. Story 7 → ajoute un sticker LIEN vers tes messages. Ensuite, crée la story à la une « Le cabinet » avec sa nouvelle couverture (onglet Profil)."
+  },
+  {
+   "id": "p03",
+   "date": "2026-11-23",
+   "label": "Lundi 23 nov.",
+   "type": "Reel",
+   "title": "Votre petit-déjeuner",
+   "media": [
+    "/home/claude/ingrid/light/p03.mp4"
+   ],
+   "caption": "Le petit-déjeuner, c'est la base de votre journée ☀️\nUn petit-déj très sucré, c'est souvent un coup de fatigue en milieu de matinée. Un petit-déj avec des protéines, c'est une énergie plus stable jusqu'au déjeuner.\nQuelques idées : des œufs, du fromage blanc, quelques amandes, un fruit de saison.\nEnregistrez la vidéo pour vous en souvenir demain matin 📌 Et si vous voulez qu'on regarde votre alimentation ensemble, écrivez-moi INFO.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p03.jpg"
   },
   {
    "id": "s04",
@@ -506,6 +421,32 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
+   "id": "p04",
+   "date": "2026-11-25",
+   "label": "Mercredi 25 nov.",
+   "type": "Reel",
+   "title": "La luxopuncture sans détour",
+   "media": [
+    "/home/claude/ingrid/light/p04.mp4"
+   ],
+   "caption": "La luxopuncture, sans détour 💡\nPas de miracle, pas d'aiguille, mais un vrai accompagnement, séance après séance.\nEnregistrez cette vidéo pour la retrouver 📌 Une question ? Écrivez INFO en message privé.\nRappel : Black November, dernier vendredi le 27 novembre !\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p04.jpg"
+  },
+  {
+   "id": "s11",
+   "date": "2026-11-25",
+   "label": "Mercredi 25 nov.",
+   "type": "Story",
+   "title": "Carte cadeau (ta vidéo)",
+   "media": [
+    "/home/claude/ingrid/light/s11.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/s11.jpg",
+   "caption": "Rien à ajouter : le texte est déjà sur la vidéo et ta voix est gardée. Publie-la telle quelle en story.",
+   "tip": "🎁 À reposter une fois par semaine jusqu'à Noël (25/11, 2/12, 9/12, 16/12). Tu peux l'enregistrer dans une story à la une « Cadeaux »."
+  },
+  {
    "id": "s05",
    "date": "2026-11-26",
    "label": "Jeudi 26 nov.",
@@ -526,6 +467,93 @@
     }
    ],
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
+  },
+  {
+   "id": "p05",
+   "date": "2026-11-27",
+   "label": "Vendredi 27 nov.",
+   "type": "Reel",
+   "title": "Dernier vendredi",
+   "media": [
+    "/home/claude/ingrid/light/p05.mp4"
+   ],
+   "caption": "🖤 DERNIER VENDREDI du Black November !\nAujourd'hui seulement, toutes mes offres :\n\n• Cure minceur 2 mois : 360 € au lieu de 480 €\n• Cure minceur 3 mois : 550 € au lieu de 720 €\n• Bouffées de chaleur (5 séances) : 240 € au lieu de 300 €\n• EFT : 70 € au lieu de 80 €\n• Magnétisme : 40 € au lieu de 50 €\n• Massage relaxation : 63 € au lieu de 90 €\n• Cupping : 45 €\n• Pressothérapie (8 séances) : 200 € au lieu de 280 €\n\nÉcrivez INFO ou appelez-moi au 06 48 12 27 14 avant ce soir.\n\n#energeticienne #luxopuncture #eft #magnetisme #cupping #bienetre #troyes #aube #saintparresauxtertres #blackfriday",
+   "tip": "🎵 Ajoute une musique au moment de publier. La dernière page reste affichée 8 secondes pour qu'on lise toutes les offres. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p05.jpg"
+  },
+  {
+   "id": "p05b",
+   "date": "2026-11-28",
+   "label": "Samedi 28 nov.",
+   "type": "Carrousel",
+   "title": "Abonnement Luxo Minceur",
+   "media": [
+    "/home/claude/ingrid/v3/carrousel_luxo_minceur/1.jpg",
+    "/home/claude/ingrid/v3/carrousel_luxo_minceur/2.jpg",
+    "/home/claude/ingrid/v3/carrousel_luxo_minceur/3.jpg",
+    "/home/claude/ingrid/v3/carrousel_luxo_minceur/4.jpg",
+    "/home/claude/ingrid/v3/carrousel_luxo_minceur/5.jpg",
+    "/home/claude/ingrid/v3/carrousel_luxo_minceur/6.jpg"
+   ],
+   "caption": "Nouveau au cabinet : l’abonnement Luxo Minceur 🌿\nDeux formules au mois, pour avancer à votre rythme :\n• Formule douce : 2 séances par mois (une tous les 15 jours), 100 €/mois\n• Formule Starter : 4 séances par mois (une par semaine), 200 €/mois\nEngagement minimum 3 mois de cure.\nOn fait le point ensemble sur votre objectif, puis on cale vos séances au cabinet. Chaque personne est différente, les résultats varient d’une personne à l’autre.\n📍 Saint-Parres-aux-Tertres\nÉcrivez « INFO » en message, je vous explique tout 💛\n\n#luxopuncture #luxominceur #energeticienne #bienetre #troyes #aube #saintparresauxtertres",
+   "tip": "Publie les 6 images dans l’ordre (une par une si Instagram les mélange). Partage ensuite le post en story."
+  },
+  {
+   "id": "p06",
+   "date": "2026-11-30",
+   "label": "Lundi 30 nov.",
+   "type": "Reel",
+   "title": "Retrouver la paix intérieure",
+   "media": [
+    "/home/claude/ingrid/light/p06.mp4"
+   ],
+   "caption": "Le bien-être intérieur, c'est un chemin 🌿\nOn ne chasse pas le négatif d'un coup : on ajoute un peu de positif chaque jour, goutte après goutte.\nC'est ce que je vous propose en séance d'EFT ou de magnétisme, au cabinet ou à distance.\nVous traversez une période chargée ? Écrivez-moi INFO.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p06.jpg"
+  },
+  {
+   "id": "s05b",
+   "date": "2026-11-30",
+   "label": "Les lundis 30 nov., 7 et 14 déc.",
+   "type": "Story",
+   "title": "Stop tabac à 150 €",
+   "media": [
+    "/home/claude/ingrid/v3/tabac/story.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/tabac/story.jpg",
+   "caption": "Tu peux ajouter le sticker « Questions » ou le lien vers ton WhatsApp.",
+   "tip": "À republier chaque lundi jusqu'à tes vacances. Quand quelqu'un t'écrit « TABAC », tu as ton client à rappeler 😉"
+  },
+  {
+   "id": "p06r",
+   "date": "2026-12-01",
+   "label": "Mardi 1er déc.",
+   "type": "Reel",
+   "title": "Recette : menu complet prêt en 20 min",
+   "media": [
+    "/home/claude/ingrid/light/r_menu.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/r_menu.jpg",
+   "caption": "Un menu complet, prêt en 20 minutes 🍲\n\nBouillon de légumes, pommes grenailles et poulet au curry : tout cuit en même temps, sans prise de tête.\n\n• Bouillon de légumes + jardinière surgelée bio, 3 min dans l'eau bouillante\n• Pommes grenailles à la poêle, filet d'huile d'olive, épices au choix, 20 min à couvert\n• Poulet mariné curry, curcuma, sel, poivre, 15 min à 180 °C au air fryer\n\nEnregistrez la recette pour vos soirs pressés, et dites-moi en commentaire si vous la testez !\n\n#recettefacile #menuequilibre #airfryer #recettesaine #cuisinemaison",
+   "tip": "Le son est déjà dedans (ta voix). Tu peux ajouter une musique douce en fond dans Instagram. Pour la couverture, choisis l'image avec « Prêt en 20 min »."
+  },
+  {
+   "id": "p06b",
+   "date": "2026-12-01",
+   "label": "Mardi 1er déc.",
+   "type": "Carrousel",
+   "title": "La stabilisation",
+   "media": [
+    "/home/claude/ingrid/v3/carrousel_stabilisation/1.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/2.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/3.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/4.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/5.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/6.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/carrousel_stabilisation/1.jpg",
+   "caption": "Objectif atteint… et maintenant ? 🌿\n\nCette année encore, beaucoup de mes clientes s'arrêtent dès qu'elles ont atteint leur objectif. Et quelques mois plus tard, je les revois avec une petite reprise.\n\nAtteindre son objectif, c'est la moitié du chemin. La stabilisation, c'est ce qui vous aide à le garder :\n• on refait le point sur la nutrition et vos besoins réels\n• on réintègre vos envies, sereinement\n• on continue les séances énergétiques, une tous les 15 jours\n\nSa durée ? Autant de temps que pour atteindre votre objectif. Par exemple : objectif atteint en 3 mois avec 12 séances, puis 3 mois de stabilisation avec 6 séances.\n\nVous arrivez au bout de votre cure ? On en parle à votre prochaine séance 💛\nÉcrivez INFO en message ou appelez-moi au 06 48 12 27 14.\n\nEnregistrez ce post pour le retrouver 📌\n\n#luxopuncture #stabilisation #pertedepoids #energeticienne #bienetre #troyes #aube #saintparresauxtertres",
+   "tip": "Fais glisser pour voir les 6 images et sélectionne-les dans l'ordre. Tu peux le publier quand tu veux, c'est une proposition de date."
   },
   {
    "id": "s06",
@@ -558,6 +586,95 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
+   "id": "sm12",
+   "date": "2026-12-01",
+   "label": "Du 1er au 31 décembre · 1 par jour",
+   "type": "Story",
+   "title": "Mes mantras de décembre",
+   "media": [
+    "/home/claude/ingrid/v3/mantras/01.jpg",
+    "/home/claude/ingrid/v3/mantras/02.jpg",
+    "/home/claude/ingrid/v3/mantras/03.jpg",
+    "/home/claude/ingrid/v3/mantras/04.jpg",
+    "/home/claude/ingrid/v3/mantras/05.jpg",
+    "/home/claude/ingrid/v3/mantras/06.jpg",
+    "/home/claude/ingrid/v3/mantras/07.jpg",
+    "/home/claude/ingrid/v3/mantras/08.jpg",
+    "/home/claude/ingrid/v3/mantras/09.jpg",
+    "/home/claude/ingrid/v3/mantras/10.jpg",
+    "/home/claude/ingrid/v3/mantras/11.jpg",
+    "/home/claude/ingrid/v3/mantras/12.jpg",
+    "/home/claude/ingrid/v3/mantras/13.jpg",
+    "/home/claude/ingrid/v3/mantras/14.jpg",
+    "/home/claude/ingrid/v3/mantras/15.jpg",
+    "/home/claude/ingrid/v3/mantras/16.jpg",
+    "/home/claude/ingrid/v3/mantras/17.jpg",
+    "/home/claude/ingrid/v3/mantras/18.jpg",
+    "/home/claude/ingrid/v3/mantras/19.jpg",
+    "/home/claude/ingrid/v3/mantras/20.jpg",
+    "/home/claude/ingrid/v3/mantras/21.jpg",
+    "/home/claude/ingrid/v3/mantras/22.jpg",
+    "/home/claude/ingrid/v3/mantras/23.jpg",
+    "/home/claude/ingrid/v3/mantras/24.jpg",
+    "/home/claude/ingrid/v3/mantras/25.jpg",
+    "/home/claude/ingrid/v3/mantras/26.jpg",
+    "/home/claude/ingrid/v3/mantras/27.jpg",
+    "/home/claude/ingrid/v3/mantras/28.jpg",
+    "/home/claude/ingrid/v3/mantras/29.jpg",
+    "/home/claude/ingrid/v3/mantras/30.jpg",
+    "/home/claude/ingrid/v3/mantras/31.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/mantras/01.jpg",
+   "caption": "Rien à écrire : publie simplement le mantra du jour en story. Tu peux ajouter une musique douce.",
+   "tip": "Chaque image porte sa date (1 = 1er décembre, 2 = 2 décembre…). Tu peux les enregistrer toutes d'un coup dans tes photos, puis en publier une chaque matin. Pense à créer une story à la une « Mantras »."
+  },
+  {
+   "id": "p07",
+   "date": "2026-12-02",
+   "label": "Mercredi 2 déc.",
+   "type": "Carrousel",
+   "title": "Vos envies vous parlent",
+   "media": [
+    "/home/claude/ingrid/v2/carrousels/ENVIES-1.jpg",
+    "/home/claude/ingrid/v2/carrousels/ENVIES-2.jpg",
+    "/home/claude/ingrid/v2/carrousels/ENVIES-3.jpg",
+    "/home/claude/ingrid/v2/carrousels/ENVIES-4.jpg",
+    "/home/claude/ingrid/v2/carrousels/ENVIES-5.jpg",
+    "/home/claude/ingrid/v2/carrousels/ENVIES-6.jpg"
+   ],
+   "caption": "Et si vos envies avaient quelque chose à vous dire ? 🍫🧂\nPlutôt que de culpabiliser, on cherche à comprendre. C'est ce que je fais avec vous en accompagnement.\nLaquelle est la vôtre ? Dites-le-moi en commentaire 👇\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
+  },
+  {
+   "id": "p06c",
+   "date": "2026-12-03",
+   "label": "Jeudi 3 déc.",
+   "type": "Carrousel",
+   "title": "Offre de Noël & bonnes résolutions",
+   "media": [
+    "/home/claude/ingrid/v3/offre_noel/1.jpg",
+    "/home/claude/ingrid/v3/offre_noel/2.jpg",
+    "/home/claude/ingrid/v3/offre_noel/3.jpg",
+    "/home/claude/ingrid/v3/offre_noel/4.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/offre_noel/1.jpg",
+   "caption": "Le plus beau cadeau de Noël ? Prendre soin de vous 🎁\n\nMon offre de Noël et bonnes résolutions :\n• Cure minceur 2 mois : 400 € au lieu de 480 €\n• Cure minceur 3 mois : 600 € au lieu de 720 €\n\nBilan santé, rééquilibrage alimentaire et mes recettes de fêtes en cadeau. Vous réservez avant les fêtes, et on démarre ensemble en janvier.\n\nÀ vous offrir… ou à offrir à quelqu'un que vous aimez 💛\nÉcrivez INFO en message ou appelez-moi au 06 48 12 27 14.\nCabinet à Saint-Parres-aux-Tertres, parking gratuit.\n\n#luxopuncture #energeticienne #noel #troyes #aube",
+   "tip": "Publie les 4 images en « Publication ». Partage-le aussi en story le jour même."
+  },
+  {
+   "id": "s06b",
+   "date": "2026-12-03",
+   "label": "Les jeudis 3, 10 et 17 déc.",
+   "type": "Story",
+   "title": "Story offre de Noël",
+   "media": [
+    "/home/claude/ingrid/v3/offre_noel/story.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/offre_noel/story.jpg",
+   "caption": "Ajoute le sticker « Lien » vers ton WhatsApp ou le sticker « Questions » si tu veux.",
+   "tip": "À republier chaque jeudi jusqu'à tes vacances (3, 10 et 17 décembre)."
+  },
+  {
    "id": "s07",
    "date": "2026-12-03",
    "label": "Jeudi 3 déc.",
@@ -582,6 +699,32 @@
     }
    ],
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
+  },
+  {
+   "id": "p08",
+   "date": "2026-12-04",
+   "label": "Vendredi 4 déc.",
+   "type": "Reel",
+   "title": "Votre première séance",
+   "media": [
+    "/home/claude/ingrid/light/p08.mp4"
+   ],
+   "caption": "Vous hésitez à franchir le pas ? Voici comment ça se passe, étape par étape 🌿\nPas de jugement, pas de pression : on prend le temps.\nÉcrivez INFO en message privé pour en parler.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p08.jpg"
+  },
+  {
+   "id": "p08b",
+   "date": "2026-12-05",
+   "label": "Samedi 5 déc.",
+   "type": "Reel",
+   "title": "Témoignage en pleine cure",
+   "media": [
+    "/home/claude/ingrid/light/p_temo.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/p_temo.jpg",
+   "caption": "Elle m'a laissée filmer pendant sa séance 💛\n\n« J'ai appris à remanger. J'ai l'impression de manger beaucoup plus, mais mieux. »\n« C'est comme si c'était juste un souvenir, et plus une envie. »\n\nPas de frustration, pas de régime compliqué : un réapprentissage dans l'assiette, à son rythme.\n\nChaque personne est différente, les ressentis varient.\nEnvie d'essayer ? Écrivez INFO en message ou appelez-moi au 06 48 12 27 14.\n\n#luxopuncture #temoignage #energeticienne #troyes #aube",
+   "tip": "Ta cliente a donné son accord ✔️ Identifie-la si elle le souhaite. Ajoute une musique douce, volume bas pour qu'on entende bien sa voix."
   },
   {
    "id": "s08",
@@ -611,6 +754,45 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
+   "id": "p08c",
+   "date": "2026-12-06",
+   "label": "Dimanche 6 déc.",
+   "type": "Reel",
+   "title": "Mon vrai frigo · batch cooking",
+   "media": [
+    "/home/claude/ingrid/light/p_frigo.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/p_frigo.jpg",
+   "caption": "Mon vrai frigo, sans mise en scène 😄\n\nPas besoin d'un frigo parfait pour bien manger : juste de quelques bases préparées à l'avance.\n\nMes 5 bases batch cooking :\n1. Une heure le dimanche\n2. Une base cuite d'avance (quinoa, riz, légumineuses)\n3. Des légumes prêts à croquer\n4. Des protéines faciles\n5. De quoi assaisonner vite\n\nEnregistrez pour dimanche prochain 📌 et dites-moi en commentaire votre base préférée !\nBesoin d'aide pour vous organiser ? Écrivez INFO en message.\n\n#batchcooking #mealprep #mangersain #troyes #energeticienne",
+   "tip": "🎵 Ajoute une musique au moment de publier (la vidéo est sans son). C'est un dimanche, le jour idéal pour ce sujet !"
+  },
+  {
+   "id": "p09",
+   "date": "2026-12-07",
+   "label": "Lundi 7 déc.",
+   "type": "Reel",
+   "title": "3 erreurs à la ménopause",
+   "media": [
+    "/home/claude/ingrid/light/p09.mp4"
+   ],
+   "caption": "La ménopause, ce n'est pas le moment de se priver 🌿\n1. Manger trop peu : souvent plus de fatigue et de fringales.\n2. Oublier les protéines : elles aident à rester rassasiée.\n3. Négliger le sommeil et le stress : ils comptent autant que l'assiette.\nJ'accompagne les femmes à cette étape, avec des conseils simples et, si vous le souhaitez, une cure de luxopuncture pour les bouffées de chaleur.\nÉcrivez-moi INFO pour en parler.\nAccompagnement bien-être, ne remplace pas un suivi médical.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur #menopause",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p09.jpg"
+  },
+  {
+   "id": "p09b",
+   "date": "2026-12-08",
+   "label": "Mardi 8 déc.",
+   "type": "Reel",
+   "title": "Ma pépite : les briochettes",
+   "media": [
+    "/home/claude/ingrid/light/p_bri.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/p_bri.jpg",
+   "caption": "Ma pépite de gourmandise 🍫 des briochettes sans gluten et sans lactose, prêtes en 20 minutes\n\nPour 6 briochettes :\n• 3 œufs\n• 150 g de poudre de lait d'amande\n• ½ c. à café de bicarbonate\n• 70 g de pépites de chocolat noir 70 %\n\nMélangez tout sauf le chocolat, ajoutez les pépites, répartissez dans 6 moules huilés, puis 15 à 17 min au four à 180 °C.\nPerles de sucre en déco pour les gourmands !\n\nEnregistrez la recette 📌 et dites-moi en commentaire si vous la testez !\n\n#recettesaine #sansgluten #sanslactose #gouterhealthy #troyes",
+   "tip": "🎵 Ajoute une musique entraînante au moment de publier (la vidéo est sans son). La dernière image avec la recette reste 6 secondes."
+  },
+  {
    "id": "s09",
    "date": "2026-12-08",
    "label": "Mardi 8 déc.",
@@ -636,6 +818,23 @@
     }
    ],
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
+  },
+  {
+   "id": "p10",
+   "date": "2026-12-09",
+   "label": "Mercredi 9 déc.",
+   "type": "Carrousel",
+   "title": "Avis clients",
+   "media": [
+    "/home/claude/ingrid/v2/carrousels/AVIS-1.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-2.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-3.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-4.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-5.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-6.jpg"
+   ],
+   "caption": "Ils m'ont fait confiance 🌿\nÀ votre tour ? Écrivez INFO en message privé.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
   },
   {
    "id": "s10",
@@ -665,62 +864,265 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
-   "id": "p00b",
-   "date": "2026-11-19",
-   "label": "Jeudi 19 nov. · dès que possible",
-   "type": "Reel",
-   "title": "Black November : petite précision",
-   "media": [
-    "/home/claude/livraison/Ingrid_BlackNovember_precision_sous-titres.mp4"
-   ],
-   "cover": "/home/claude/livraison/posters/ingrid_bn_precision.jpg",
-   "caption": "Petite précision sur mon Black November 🖤\nLes achats des soins en promo se font uniquement les vendredis : il en reste 2, le 20 et le 27 novembre.\nLes séances, elles, se programment ensuite sur les autres jours de la semaine, selon vos disponibilités et les miennes.\nÉcrivez-moi en message pour réserver 💛\n\n#blacknovember #energeticienne #troyes #aube #luxopuncture #bienetre",
-   "tip": "Ta vidéo, avec les sous-titres qui défilent. Ajoute une musique très douce (volume bas) ou pas de musique, et partage-la en story."
-  },
-  {
-   "id": "l00",
-   "date": "2026-11-19",
-   "label": "Jeudi 19 nov. · ta nouvelle identité",
-   "type": "Logo",
-   "title": "Ton nouveau logo",
-   "media": [
-    "/home/claude/ingrid/v3/logo/Logo_A_or_sur_vert_tendre.jpg",
-    "/home/claude/ingrid/v3/logo/Logo_B_or_sur_ivoire.jpg",
-    "/home/claude/ingrid/v3/logo/Logo_C_ivoire_sur_sauge.jpg",
-    "/home/claude/ingrid/v3/profil/Photo_de_profil.jpg"
-   ],
-   "caption": "",
-   "tip": "Rien à publier ici : ce sont tes logos. A (or sur vert tendre) = ton logo principal. C (ivoire sur sauge) = ta version foncée pour certaines stories. Enregistre-les dans ta galerie avec le bouton ci-dessous. Pour une imprimeuse (cartes, enseigne), demande-moi les fichiers vectoriels : je te les envoie."
-  },
-  {
-   "id": "p01b",
-   "date": "2026-11-21",
-   "label": "Samedi 21 nov.",
-   "type": "Reel",
-   "title": "Visite guidée du cabinet",
-   "media": [
-    "/home/claude/livraison/Ingrid_Reel_Visite_du_cabinet_v3.mp4"
-   ],
-   "cover": "/home/claude/livraison/posters/ingrid_cabinet.jpg",
-   "caption": "Bienvenue dans mon cabinet 🌿\nLe circuit a été pensé comme ça : en salle d’attente, on dépose toutes ses énergies… et on récupère les bonnes dans la salle Sérénité. Puis place à la détente dans la salle Cocon.\nVenir ici, c’est enfin prendre le temps de prendre soin de vous. Mon rôle ? Vous accompagner à respecter cette promesse que vous vous êtes faite 💛\n📍 Saint-Parres-aux-Tertres\nÉcrivez « INFO » en message pour prendre rendez-vous\n\n#energeticienne #luxopuncture #magnetisme #bienetre #troyes #aube #saintparresauxtertres",
-   "tip": "🎵 Ajoute une musique douce depuis Instagram au moment de publier. Partage ensuite le reel en story, avant tes 7 stories « Le cabinet »."
-  },
-  {
-   "id": "p05b",
-   "date": "2026-11-28",
-   "label": "Samedi 28 nov.",
+   "id": "p11",
+   "date": "2026-12-11",
+   "label": "Vendredi 11 déc.",
    "type": "Carrousel",
-   "title": "Abonnement Luxo Minceur",
+   "title": "Carte cadeau",
    "media": [
-    "/home/claude/ingrid/v3/carrousel_luxo_minceur/1.jpg",
-    "/home/claude/ingrid/v3/carrousel_luxo_minceur/2.jpg",
-    "/home/claude/ingrid/v3/carrousel_luxo_minceur/3.jpg",
-    "/home/claude/ingrid/v3/carrousel_luxo_minceur/4.jpg",
-    "/home/claude/ingrid/v3/carrousel_luxo_minceur/5.jpg",
-    "/home/claude/ingrid/v3/carrousel_luxo_minceur/6.jpg"
+    "/home/claude/ingrid/v2/carrousels/CADEAU-1.jpg",
+    "/home/claude/ingrid/v2/carrousels/CADEAU-2.jpg",
+    "/home/claude/ingrid/v2/carrousels/CADEAU-3.jpg"
    ],
-   "caption": "Nouveau au cabinet : l’abonnement Luxo Minceur 🌿\nDeux formules au mois, pour avancer à votre rythme :\n• Formule douce : 2 séances par mois (une tous les 15 jours), 100 €/mois\n• Formule Starter : 4 séances par mois (une par semaine), 200 €/mois\nEngagement minimum 3 mois de cure.\nOn fait le point ensemble sur votre objectif, puis on cale vos séances au cabinet. Chaque personne est différente, les résultats varient d’une personne à l’autre.\n📍 Saint-Parres-aux-Tertres\nÉcrivez « INFO » en message, je vous explique tout 💛\n\n#luxopuncture #luxominceur #energeticienne #bienetre #troyes #aube #saintparresauxtertres",
-   "tip": "Publie les 6 images dans l’ordre (une par une si Instagram les mélange). Partage ensuite le post en story."
+   "caption": "Une idée cadeau qui fait vraiment du bien ? 🎁\nOffrez une carte cadeau : massage relaxation, soin énergétique, luxopuncture… La personne choisit le soin qui lui fait du bien.\nÉcrivez-moi INFO pour la commander.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
+  },
+  {
+   "id": "p12c",
+   "date": "2026-12-12",
+   "label": "Samedi 12 déc.",
+   "type": "Reel",
+   "title": "Recette : fondant au chocolat sans farine",
+   "media": [
+    "/home/claude/ingrid/light/r_fondant.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/r_fondant.jpg",
+   "caption": "Mon fondant au chocolat sans farine 🍫\n\nCoulant à cœur, avec de la purée d'amandes et du sucre de coco. Et seulement 12 minutes au four !\n\nIl fait partie de mon menu de Noël, toute la recette est à la fin de la vidéo.\n\nEnregistrez-la pour les fêtes 📌 et envoyez-la à une amie gourmande.\n\n#fondantauchocolat #sansgluten #dessertmaison #troyes #energeticienne",
+   "tip": "Ajoute une musique douce dans Instagram avant de publier. Pour la couverture, choisis l'image avec le titre."
+  },
+  {
+   "id": "p12",
+   "date": "2026-12-14",
+   "label": "Lundi 14 déc.",
+   "type": "Reel",
+   "title": "EFT et magnétisme à distance",
+   "media": [
+    "/home/claude/ingrid/light/p12.mp4"
+   ],
+   "caption": "Pas besoin d'habiter à côté pour être accompagné(e) 🌍\nEFT et magnétisme : je vous accompagne aussi à distance.\nÉcrivez INFO pour en savoir plus.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p12.jpg"
+  },
+  {
+   "id": "p12b",
+   "date": "2026-12-15",
+   "label": "Mardi 15 déc.",
+   "type": "Carrousel",
+   "title": "Mon menu de Noël",
+   "media": [
+    "/home/claude/ingrid/v3/menu_noel/1.jpg",
+    "/home/claude/ingrid/v3/menu_noel/2.jpg",
+    "/home/claude/ingrid/v3/menu_noel/3.jpg",
+    "/home/claude/ingrid/v3/menu_noel/4.jpg",
+    "/home/claude/ingrid/v3/menu_noel/5.jpg",
+    "/home/claude/ingrid/v3/menu_noel/6.jpg",
+    "/home/claude/ingrid/v3/menu_noel/7.jpg",
+    "/home/claude/ingrid/v3/menu_noel/8.jpg",
+    "/home/claude/ingrid/v3/menu_noel/9.jpg",
+    "/home/claude/ingrid/v3/menu_noel/10.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/menu_noel/1.jpg",
+   "caption": "Mon menu de Noël 🎄 léger, gourmand et fait maison\n\nEntrées : tartare de saumon ou carpaccio de Saint-Jacques au fruit de la passion, et quelques huîtres\nPlats : volaille rôtie au beurre truffé, ou filets de dorade et tagliatelles de légumes\nDesserts : pavlova aux fruits rouges, fondant au chocolat ou flan aux fruits rouges\n\nToutes les recettes sont dans le carrousel 👉\nEnregistrez ce post pour le retrouver le jour J 📌 et envoyez-le à celle qui cuisine pour Noël !\n\nEnvie d'idées adaptées à vos besoins ? Écrivez INFO en message.\n\n#menudenoel #recettesaines #noel #troyes #energeticienne",
+   "tip": "Sélectionne les 10 images dans l'ordre et publie-les en « Publication » (pas en Reel). Tu peux le republier en story le 20 décembre."
+  },
+  {
+   "id": "p12d",
+   "date": "2026-12-31",
+   "label": "Jeudi 31 déc.",
+   "type": "Reel",
+   "title": "Message nouvelle année : « Arrête de penser »",
+   "media": [
+    "/home/claude/ingrid/light/r_penser.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/r_penser.jpg",
+   "caption": "Mon message pour la nouvelle année 💛\n\nOn ne peut pas demander à son corps de changer si on ne change rien. Pas tout d'un coup : au moins une chose.\n\n2027 arrive, c'est le moment idéal pour se lancer. Et vous pouvez même commencer dès maintenant.\n\nEt vous, quelle est LA chose que vous voulez changer cette année ? Dites-le-moi en commentaire 👇\n\n#nouvelleannee #bonnesresolutions #bienetre #troyes #energeticienne",
+   "tip": "Le son est déjà dedans (sa voix). Tu peux ajouter une musique très douce en fond dans Instagram."
+  },
+  {
+   "id": "j01",
+   "date": "2027-01-04",
+   "label": "Lundi 4 janv.",
+   "type": "Carrousel",
+   "title": "Nouveau : accompagnement nutrition santé",
+   "media": [
+    "/home/claude/ingrid/v3/janvier/nutrition_offre/1.jpg",
+    "/home/claude/ingrid/v3/janvier/nutrition_offre/2.jpg",
+    "/home/claude/ingrid/v3/janvier/nutrition_offre/3.jpg",
+    "/home/claude/ingrid/v3/janvier/nutrition_offre/4.jpg",
+    "/home/claude/ingrid/v3/janvier/nutrition_offre/5.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/janvier/nutrition_offre/1.jpg",
+   "caption": "Nouveau en 2027 ✨ mon accompagnement nutrition santé\n\nPour manger mieux, retrouver de l'énergie et prendre soin de votre santé, sans régime ni frustration.\n\n• La consultation : 80 €, 1 heure au cabinet ou en visio\n• Le suivi 3 mois : 200 €, 1 consultation par mois en visio ou par téléphone\n\nOn commence en janvier ? Écrivez INFO en message ou appelez-moi au 06 48 12 27 14.\n\n#nutrition #mangersain #reequilibragealimentaire #troyes #energeticienne",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j02",
+   "date": "2027-01-06",
+   "label": "Mercredi 6 janv.",
+   "type": "Carrousel",
+   "title": "Où part la graisse ?",
+   "media": [
+    "/home/claude/ingrid/v3/janvier/poids_respiration/1.jpg",
+    "/home/claude/ingrid/v3/janvier/poids_respiration/2.jpg",
+    "/home/claude/ingrid/v3/janvier/poids_respiration/3.jpg",
+    "/home/claude/ingrid/v3/janvier/poids_respiration/4.jpg",
+    "/home/claude/ingrid/v3/janvier/poids_respiration/5.jpg",
+    "/home/claude/ingrid/v3/janvier/poids_respiration/6.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/janvier/poids_respiration/1.jpg",
+   "caption": "Quand on perd du poids, où part la graisse ? 🤔\n\nLa réponse surprend même beaucoup de professionnels de santé : 84 % s'en va… par la respiration, sous forme de CO₂. Les 16 % restants partent sous forme d'eau.\n\nMais attention, respirer plus vite ne fait pas maigrir 😉 Tout est dans le carrousel 👉\n\nSource : Meerman & Brown, BMJ 2014.\n\nEnvoyez ce post à une amie qui adore les anecdotes !\n\n#lesaviezvous #pertedepoids #sante #nutrition #energeticienne",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j03",
+   "date": "2027-01-08",
+   "label": "Vendredi 8 janv.",
+   "type": "Carrousel",
+   "title": "Protéines selon l'âge",
+   "media": [
+    "/home/claude/ingrid/v3/janvier/proteines/1.jpg",
+    "/home/claude/ingrid/v3/janvier/proteines/2.jpg",
+    "/home/claude/ingrid/v3/janvier/proteines/3.jpg",
+    "/home/claude/ingrid/v3/janvier/proteines/4.jpg",
+    "/home/claude/ingrid/v3/janvier/proteines/5.jpg",
+    "/home/claude/ingrid/v3/janvier/proteines/6.jpg",
+    "/home/claude/ingrid/v3/janvier/proteines/7.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/janvier/proteines/1.jpg",
+   "caption": "Vos besoins en protéines changent avec l'âge 💪\n\n• 0,83 g par kilo et par jour pour un adulte (Anses)\n• 1 à 1,2 g par kilo et par jour après 65 ans (groupe d'experts PROT-AGE)\n• et autant pour les femmes ménopausées (consensus européen ESCEO)\n\nLe bon réflexe : des protéines à chaque repas.\n\nVos besoins dépendent de votre poids, de votre activité et de votre santé. On fait le point ensemble ? Écrivez INFO.\n\nEnregistrez ce post 📌\n\n#proteines #menopause #nutrition #musculation #troyes",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j07",
+   "date": "2027-01-09",
+   "label": "Samedi 9 janv.",
+   "type": "Carrousel",
+   "title": "Recette : tagliatelles de carottes",
+   "media": [
+    "/home/claude/ingrid/v3/recettes/tagliatelles_carottes/1.jpg",
+    "/home/claude/ingrid/v3/recettes/tagliatelles_carottes/2.jpg",
+    "/home/claude/ingrid/v3/recettes/tagliatelles_carottes/3.jpg",
+    "/home/claude/ingrid/v3/recettes/tagliatelles_carottes/4.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/recettes/tagliatelles_carottes/1.jpg",
+   "caption": "Mes tagliatelles de carottes 🥕 prêtes en 5 minutes\n\nUne façon toute simple de manger plus de légumes : des lanières de carottes, une pointe d'échalote, un peu de crème de soja… et c'est prêt !\n\nLa recette complète est dans le carrousel 👉\n\nVous la testez cette semaine ? Dites-le-moi en commentaire, et enregistrez le post pour le retrouver 📌\n\n#recettefacile #legumes #mangersain #troyes #energeticienne",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j04",
+   "date": "2027-01-11",
+   "label": "Lundi 11 janv.",
+   "type": "Carrousel",
+   "title": "Ménopause : pourquoi le ventre change",
+   "media": [
+    "/home/claude/ingrid/v3/janvier/menopause_ventre/1.jpg",
+    "/home/claude/ingrid/v3/janvier/menopause_ventre/2.jpg",
+    "/home/claude/ingrid/v3/janvier/menopause_ventre/3.jpg",
+    "/home/claude/ingrid/v3/janvier/menopause_ventre/4.jpg",
+    "/home/claude/ingrid/v3/janvier/menopause_ventre/5.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/janvier/menopause_ventre/1.jpg",
+   "caption": "Pourquoi le ventre change à la ménopause ? Non, ce n'est pas un manque de volonté 💛\n\nQuand les œstrogènes baissent, le corps a tendance à stocker davantage au niveau du ventre. Et en même temps, la masse musculaire diminue peu à peu.\n\nMes 4 piliers : des protéines à chaque repas, du renforcement musculaire, un bon sommeil et un accompagnement bienveillant.\n\nChaque femme est différente. Vous vous reconnaissez ? Écrivez INFO en message.\n\n#menopause #perimenopause #femme50ans #bienetre #energeticienne",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j05",
+   "date": "2027-01-13",
+   "label": "Mercredi 13 janv.",
+   "type": "Carrousel",
+   "title": "Bouger sans s'épuiser",
+   "media": [
+    "/home/claude/ingrid/v3/janvier/bouger/1.jpg",
+    "/home/claude/ingrid/v3/janvier/bouger/2.jpg",
+    "/home/claude/ingrid/v3/janvier/bouger/3.jpg",
+    "/home/claude/ingrid/v3/janvier/bouger/4.jpg",
+    "/home/claude/ingrid/v3/janvier/bouger/5.jpg",
+    "/home/claude/ingrid/v3/janvier/bouger/6.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/janvier/bouger/1.jpg",
+   "caption": "Pas besoin de vous épuiser pour bouger 🚶‍♀️\n\nL'OMS recommande au moins 150 minutes d'activité modérée par semaine, et du renforcement musculaire 2 fois par semaine.\n\nMoi, je fais simple : marche, yoga, méditation, et 3 séances de 30 minutes de renforcement avec charges.\n\nEt vous, c'est quoi votre activité préférée ? Dites-le-moi en commentaire 👇\n\n#sport #marche #renforcementmusculaire #sante #troyes",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j06",
+   "date": "2027-01-15",
+   "label": "Vendredi 15 janv.",
+   "type": "Carrousel",
+   "title": "Le sucre et la peau",
+   "media": [
+    "/home/claude/ingrid/v3/janvier/sucre_peau/1.jpg",
+    "/home/claude/ingrid/v3/janvier/sucre_peau/2.jpg",
+    "/home/claude/ingrid/v3/janvier/sucre_peau/3.jpg",
+    "/home/claude/ingrid/v3/janvier/sucre_peau/4.jpg",
+    "/home/claude/ingrid/v3/janvier/sucre_peau/5.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/janvier/sucre_peau/1.jpg",
+   "caption": "Le sucre, ennemi de votre peau ? Parlons de la glycation ✨\n\nQuand il y a beaucoup de sucre dans le sang, il se fixe sur le collagène. Avec le temps, la peau perd de sa souplesse.\n\nMes gestes : limiter les sucres rapides, associer fibres et protéines, préférer les cuissons douces.\n\nEnregistrez ce post et partagez-le à une amie 💛\n\n#beaute #glycation #peau #nutrition #energeticienne",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j08",
+   "date": "2027-01-16",
+   "label": "Samedi 16 janv.",
+   "type": "Carrousel",
+   "title": "Recette : cake à l'orange sans gluten",
+   "media": [
+    "/home/claude/ingrid/v3/recettes/cake_orange/1.jpg",
+    "/home/claude/ingrid/v3/recettes/cake_orange/2.jpg",
+    "/home/claude/ingrid/v3/recettes/cake_orange/3.jpg",
+    "/home/claude/ingrid/v3/recettes/cake_orange/4.jpg",
+    "/home/claude/ingrid/v3/recettes/cake_orange/5.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/recettes/cake_orange/1.jpg",
+   "caption": "Mon cake à l'orange sans gluten 🍊\n\nMoelleux et parfumé, avec du sucre de coco, du lait de coco et des zestes d'orange bio. Et un petit glaçage à l'orange si vous en avez envie !\n\nToute la recette est dans le carrousel 👉\n\nEnregistrez-la pour votre prochain goûter 📌 et envoyez-la à une amie gourmande.\n\n#sansgluten #gouterhealthy #recettemaison #troyes #energeticienne",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j10",
+   "date": "2027-01-20",
+   "label": "Mercredi 20 janv.",
+   "type": "Reel",
+   "title": "Femme 50 ans : ce qui change",
+   "media": [
+    "/home/claude/ingrid/light/r_50ans.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/r_50ans.jpg",
+   "caption": "Après 45-50 ans, on cherche souvent à perdre du poids. Moi aussi, j'ai cédé à la tentation de manger moins 🙈\n\nAu final, j'ai choisi autre chose : prendre soin de mon corps et de ce changement de rythme, hormonal notamment.\n\n• Je mange mieux et je revois mes apports en protéines\n• Je privilégie la marche au quotidien\n• Je fais du renforcement musculaire pour préserver muscles et os\n\nC'est une nouvelle étape de vie, et j'ai envie de l'aborder en pleine santé. Les bonnes habitudes se construisent sur le long terme 💛\n\nEt vous, qu'est-ce qui a changé pour vous après 45 ans ? Dites-le-moi en commentaire 👇\n\n#femme50ans #menopause #renforcementmusculaire #bienvieillir #energeticienne",
+   "tip": "Ajoute une musique douce dans Instagram avant de publier. Pour la couverture, choisis l'image avec « Après 50 ans »."
+  },
+  {
+   "id": "j09",
+   "date": "2027-01-23",
+   "label": "Samedi 23 janv.",
+   "type": "Carrousel",
+   "title": "Recette : crumble aux fruits rouges",
+   "media": [
+    "/home/claude/ingrid/v3/recettes/crumble/1.jpg",
+    "/home/claude/ingrid/v3/recettes/crumble/2.jpg",
+    "/home/claude/ingrid/v3/recettes/crumble/3.jpg",
+    "/home/claude/ingrid/v3/recettes/crumble/4.jpg",
+    "/home/claude/ingrid/v3/recettes/crumble/5.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/recettes/crumble/1.jpg",
+   "caption": "Mon crumble aux fruits rouges sans gluten 🍓\n\nCroustillant dessus, fondant dessous. Mon astuce : prenez des fruits surgelés, ils libèrent leur jus pendant la cuisson.\n\nLa recette est dans le carrousel 👉\n\nVous la testez ? Dites-le-moi en commentaire, et enregistrez le post 📌\n\n#crumble #sansgluten #dessertmaison #troyes #energeticienne",
+   "tip": "Publie les images dans l'ordre en « Publication »."
+  },
+  {
+   "id": "j11",
+   "date": "2027-01-30",
+   "label": "Samedi 30 janv.",
+   "type": "Carrousel",
+   "title": "Recette : biscuits cuillère sans gluten",
+   "media": [
+    "/home/claude/ingrid/v3/recettes/biscuits_cuillere/1.jpg",
+    "/home/claude/ingrid/v3/recettes/biscuits_cuillere/2.jpg",
+    "/home/claude/ingrid/v3/recettes/biscuits_cuillere/3.jpg",
+    "/home/claude/ingrid/v3/recettes/biscuits_cuillere/4.jpg",
+    "/home/claude/ingrid/v3/recettes/biscuits_cuillere/5.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/recettes/biscuits_cuillere/1.jpg",
+   "caption": "Mes biscuits cuillère sans gluten 🤍\n\nAvec du sucre de coco et de la farine sans gluten, c'est la base de plein de desserts : tiramisu, charlotte… ou tout simplement avec un thé.\n\nLa recette est dans le carrousel 👉\n\nEnregistrez-la 📌 et dites-moi en commentaire dans quel dessert vous allez les utiliser !\n\n#biscuitscuillere #sansgluten #recettemaison #troyes #energeticienne",
+   "tip": "Publie les images dans l'ordre en « Publication »."
   }
  ]
 }
