@@ -525,6 +525,30 @@
    "tip": "À republier chaque lundi jusqu'à tes vacances. Quand quelqu'un t'écrit « TABAC », tu as ton client à rappeler 😉"
   },
   {
+   "id": "p05t",
+   "date": "2026-11-30",
+   "label": "Dès que la maman a dit oui",
+   "type": "Post",
+   "title": "Témoignage : séance d'EFT",
+   "media": [
+    "/home/claude/ingrid/v3/temoignage_eft/post_temoignage_eft.jpg"
+   ],
+   "caption": "Ce genre de message me touche profondément 🤍\n\nUne maman m'a écrit après la séance d'EFT de sa fille. Merci pour sa confiance, et merci de me permettre de partager ses mots.\n\nChaque personne est unique : l'EFT accompagne, mais ne remplace pas un suivi médical.\n\nVous souhaitez en savoir plus sur mes séances ? Écrivez-moi en message.\n\n#eft #energeticienne #bienetre #troyes #temoignage",
+   "tip": "Demande d'abord à la maman si elle est d'accord pour que tu partages son message (sans son nom). Une fois son accord, publie quand tu veux cette semaine."
+  },
+  {
+   "id": "s05t",
+   "date": "2026-11-30",
+   "label": "Le même jour que le post",
+   "type": "Story",
+   "title": "Témoignage EFT en story",
+   "media": [
+    "/home/claude/ingrid/v3/temoignage_eft/story_temoignage_eft.jpg"
+   ],
+   "caption": "",
+   "tip": "Ajoute un sticker « Message » ou « Lien » vers ta prise de RDV."
+  },
+  {
    "id": "p06r",
    "date": "2026-12-01",
    "label": "Mardi 1er déc.",
