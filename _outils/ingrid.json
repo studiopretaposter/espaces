@@ -605,24 +605,6 @@
    "tip": "Le son est déjà dedans (ta voix). Tu peux ajouter une musique douce en fond dans Instagram. Pour la couverture, choisis l'image avec « Prêt en 20 min »."
   },
   {
-   "id": "p06b",
-   "date": "2026-12-01",
-   "label": "Mardi 1er déc.",
-   "type": "Carrousel",
-   "title": "La stabilisation",
-   "media": [
-    "/home/claude/ingrid/v3/carrousel_stabilisation/1.jpg",
-    "/home/claude/ingrid/v3/carrousel_stabilisation/2.jpg",
-    "/home/claude/ingrid/v3/carrousel_stabilisation/3.jpg",
-    "/home/claude/ingrid/v3/carrousel_stabilisation/4.jpg",
-    "/home/claude/ingrid/v3/carrousel_stabilisation/5.jpg",
-    "/home/claude/ingrid/v3/carrousel_stabilisation/6.jpg"
-   ],
-   "cover": "/home/claude/ingrid/v3/carrousel_stabilisation/1.jpg",
-   "caption": "Objectif atteint… et maintenant ? 🌿\n\nCette année encore, beaucoup de mes clientes s'arrêtent dès qu'elles ont atteint leur objectif. Et quelques mois plus tard, je les revois avec une petite reprise.\n\nAtteindre son objectif, c'est la moitié du chemin. La stabilisation, c'est ce qui vous aide à le garder :\n• on refait le point sur la nutrition et vos besoins réels\n• on réintègre vos envies, sereinement\n• on continue les séances énergétiques, une tous les 15 jours\n\nSa durée ? Autant de temps que pour atteindre votre objectif. Par exemple : objectif atteint en 3 mois avec 12 séances, puis 3 mois de stabilisation avec 6 séances.\n\nVous arrivez au bout de votre cure ? On en parle à votre prochaine séance 💛\nÉcrivez INFO en message ou appelez-moi au 06 48 12 27 14.\n\nEnregistrez ce post pour le retrouver 📌\n\n#luxopuncture #stabilisation #pertedepoids #energeticienne #bienetre #troyes #aube #saintparresauxtertres",
-   "tip": "Fais glisser pour voir les 6 images et sélectionne-les dans l'ordre. Tu peux le publier quand tu veux, c'est une proposition de date."
-  },
-  {
    "id": "s06",
    "date": "2026-12-01",
    "label": "Mardi 1er déc.",
@@ -686,32 +668,6 @@
    "tip": "Publie les 4 images en « Publication ». Partage-le aussi en story le jour même."
   },
   {
-   "id": "s07",
-   "date": "2026-12-03",
-   "label": "Jeudi 3 déc.",
-   "type": "Story",
-   "title": "Souffler avant les fêtes",
-   "media": [
-    "/home/claude/ingrid/v2/stories2/4 Fin d'année chargée.jpg"
-   ],
-   "caption": "",
-   "steps": [
-    {
-     "what": "Image prête",
-     "text": "Ajoute le sticker Sondage : « Oui, beaucoup / Ça va »"
-    },
-    {
-     "what": "Toi face caméra",
-     "text": "« Si c'est votre cas, prenez 2 minutes pour vous : respirez lentement, 5 fois. »"
-    },
-    {
-     "what": "Toi face caméra",
-     "text": "« Et si vous avez besoin d'un vrai moment pour vous, je suis là. Écrivez-moi INFO. »"
-    }
-   ],
-   "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
-  },
-  {
    "id": "cc0",
    "date": "2026-12-03",
    "label": "Jeudi 3 déc. · 18h",
@@ -723,32 +679,6 @@
    "cover": "/home/claude/livraison/posters/ingrid_teaser_concours.jpg",
    "caption": "",
    "tip": "À publier en story, telle quelle. Tu peux juste ajouter une musique de Noël depuis Instagram."
-  },
-  {
-   "id": "s06b",
-   "date": "2026-12-03",
-   "label": "Les jeudis 3, 10 et 17 déc.",
-   "type": "Story",
-   "title": "Story offre de Noël",
-   "media": [
-    "/home/claude/ingrid/v3/offre_noel/story.jpg"
-   ],
-   "cover": "/home/claude/ingrid/v3/offre_noel/story.jpg",
-   "caption": "Ajoute le sticker « Lien » vers ton WhatsApp ou le sticker « Questions » si tu veux.",
-   "tip": "À republier chaque jeudi jusqu'à tes vacances (3, 10 et 17 décembre)."
-  },
-  {
-   "id": "p08",
-   "date": "2026-12-04",
-   "label": "Vendredi 4 déc.",
-   "type": "Reel",
-   "title": "Votre première séance",
-   "media": [
-    "/home/claude/ingrid/light/p08.mp4"
-   ],
-   "caption": "Vous hésitez à franchir le pas ? Voici comment ça se passe, étape par étape 🌿\nPas de jugement, pas de pression : on prend le temps.\nÉcrivez INFO en message privé pour en parler.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p08.jpg"
   },
   {
    "id": "cc1",
@@ -779,19 +709,6 @@
    "tip": "À publier en story juste après le post, telle quelle."
   },
   {
-   "id": "p08b",
-   "date": "2026-12-05",
-   "label": "Samedi 5 déc.",
-   "type": "Reel",
-   "title": "Témoignage en pleine cure",
-   "media": [
-    "/home/claude/ingrid/light/p_temo.mp4"
-   ],
-   "cover": "/home/claude/ingrid/light/p_temo.jpg",
-   "caption": "Elle m'a laissée filmer pendant sa séance 💛\n\n« J'ai appris à remanger. J'ai l'impression de manger beaucoup plus, mais mieux. »\n« C'est comme si c'était juste un souvenir, et plus une envie. »\n\nPas de frustration, pas de régime compliqué : un réapprentissage dans l'assiette, à son rythme.\n\nChaque personne est différente, les ressentis varient.\nEnvie d'essayer ? Écrivez INFO en message ou appelez-moi au 06 48 12 27 14.\n\n#luxopuncture #temoignage #energeticienne #troyes #aube",
-   "tip": "Ta cliente a donné son accord ✔️ Identifie-la si elle le souhaite. Ajoute une musique douce, volume bas pour qu'on entende bien sa voix."
-  },
-  {
    "id": "s08",
    "date": "2026-12-05",
    "label": "Samedi 5 déc.",
@@ -819,22 +736,61 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
-   "id": "p08c",
+   "id": "s07",
+   "date": "2026-12-06",
+   "label": "Dimanche 6 déc.",
+   "type": "Story",
+   "title": "Souffler avant les fêtes",
+   "media": [
+    "/home/claude/ingrid/v2/stories2/4 Fin d'année chargée.jpg"
+   ],
+   "caption": "",
+   "steps": [
+    {
+     "what": "Image prête",
+     "text": "Ajoute le sticker Sondage : « Oui, beaucoup / Ça va »"
+    },
+    {
+     "what": "Toi face caméra",
+     "text": "« Si c'est votre cas, prenez 2 minutes pour vous : respirez lentement, 5 fois. »"
+    },
+    {
+     "what": "Toi face caméra",
+     "text": "« Et si vous avez besoin d'un vrai moment pour vous, je suis là. Écrivez-moi INFO. »"
+    }
+   ],
+   "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
+  },
+  {
+   "id": "p08",
    "date": "2026-12-06",
    "label": "Dimanche 6 déc.",
    "type": "Reel",
-   "title": "Mon vrai frigo · batch cooking",
+   "title": "Votre première séance",
    "media": [
-    "/home/claude/ingrid/light/p_frigo.mp4"
+    "/home/claude/ingrid/light/p08.mp4"
    ],
-   "cover": "/home/claude/ingrid/light/p_frigo.jpg",
-   "caption": "Mon vrai frigo, sans mise en scène 😄\n\nPas besoin d'un frigo parfait pour bien manger : juste de quelques bases préparées à l'avance.\n\nMes 5 bases batch cooking :\n1. Une heure le dimanche\n2. Une base cuite d'avance (quinoa, riz, légumineuses)\n3. Des légumes prêts à croquer\n4. Des protéines faciles\n5. De quoi assaisonner vite\n\nEnregistrez pour dimanche prochain 📌 et dites-moi en commentaire votre base préférée !\nBesoin d'aide pour vous organiser ? Écrivez INFO en message.\n\n#batchcooking #mealprep #mangersain #troyes #energeticienne",
-   "tip": "🎵 Ajoute une musique au moment de publier (la vidéo est sans son). C'est un dimanche, le jour idéal pour ce sujet !"
+   "caption": "Vous hésitez à franchir le pas ? Voici comment ça se passe, étape par étape 🌿\nPas de jugement, pas de pression : on prend le temps.\nÉcrivez INFO en message privé pour en parler.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p08.jpg"
+  },
+  {
+   "id": "p08b",
+   "date": "2026-12-07",
+   "label": "Lundi 7 déc.",
+   "type": "Reel",
+   "title": "Témoignage en pleine cure",
+   "media": [
+    "/home/claude/ingrid/light/p_temo.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/p_temo.jpg",
+   "caption": "Elle m'a laissée filmer pendant sa séance 💛\n\n« J'ai appris à remanger. J'ai l'impression de manger beaucoup plus, mais mieux. »\n« C'est comme si c'était juste un souvenir, et plus une envie. »\n\nPas de frustration, pas de régime compliqué : un réapprentissage dans l'assiette, à son rythme.\n\nChaque personne est différente, les ressentis varient.\nEnvie d'essayer ? Écrivez INFO en message ou appelez-moi au 06 48 12 27 14.\n\n#luxopuncture #temoignage #energeticienne #troyes #aube",
+   "tip": "Ta cliente a donné son accord ✔️ Identifie-la si elle le souhaite. Ajoute une musique douce, volume bas pour qu'on entende bien sa voix."
   },
   {
    "id": "p09",
-   "date": "2026-12-07",
-   "label": "Lundi 7 déc.",
+   "date": "2026-12-08",
+   "label": "Mardi 8 déc.",
    "type": "Reel",
    "title": "3 erreurs à la ménopause",
    "media": [
@@ -843,19 +799,6 @@
    "caption": "La ménopause, ce n'est pas le moment de se priver 🌿\n1. Manger trop peu : souvent plus de fatigue et de fringales.\n2. Oublier les protéines : elles aident à rester rassasiée.\n3. Négliger le sommeil et le stress : ils comptent autant que l'assiette.\nJ'accompagne les femmes à cette étape, avec des conseils simples et, si vous le souhaitez, une cure de luxopuncture pour les bouffées de chaleur.\nÉcrivez-moi INFO pour en parler.\nAccompagnement bien-être, ne remplace pas un suivi médical.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur #menopause",
    "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
    "cover": "/home/claude/ingrid/light/p09.jpg"
-  },
-  {
-   "id": "p09b",
-   "date": "2026-12-08",
-   "label": "Mardi 8 déc.",
-   "type": "Reel",
-   "title": "Ma pépite : les briochettes",
-   "media": [
-    "/home/claude/ingrid/light/p_bri.mp4"
-   ],
-   "cover": "/home/claude/ingrid/light/p_bri.jpg",
-   "caption": "Ma pépite de gourmandise 🍫 des briochettes sans gluten et sans lactose, prêtes en 20 minutes\n\nPour 6 briochettes :\n• 3 œufs\n• 150 g de poudre de lait d'amande\n• ½ c. à café de bicarbonate\n• 70 g de pépites de chocolat noir 70 %\n\nMélangez tout sauf le chocolat, ajoutez les pépites, répartissez dans 6 moules huilés, puis 15 à 17 min au four à 180 °C.\nPerles de sucre en déco pour les gourmands !\n\nEnregistrez la recette 📌 et dites-moi en commentaire si vous la testez !\n\n#recettesaine #sansgluten #sanslactose #gouterhealthy #troyes",
-   "tip": "🎵 Ajoute une musique entraînante au moment de publier (la vidéo est sans son). La dernière image avec la recette reste 6 secondes."
   },
   {
    "id": "s09",
@@ -885,21 +828,30 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
-   "id": "p10",
+   "id": "s06b",
    "date": "2026-12-09",
-   "label": "Mercredi 9 déc.",
-   "type": "Carrousel",
-   "title": "Avis clients",
+   "label": "Les mercredis 9 et 16 déc.",
+   "type": "Story",
+   "title": "Story offre de Noël",
    "media": [
-    "/home/claude/ingrid/v2/carrousels/AVIS-1.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-2.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-3.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-4.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-5.jpg",
-    "/home/claude/ingrid/v2/carrousels/AVIS-6.jpg"
+    "/home/claude/ingrid/v3/offre_noel/story.jpg"
    ],
-   "caption": "Ils m'ont fait confiance 🌿\nÀ votre tour ? Écrivez INFO en message privé.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
+   "cover": "/home/claude/ingrid/v3/offre_noel/story.jpg",
+   "caption": "Ajoute le sticker « Lien » vers ton WhatsApp ou le sticker « Questions » si tu veux.",
+   "tip": "À republier chaque jeudi jusqu'à tes vacances (3, 10 et 17 décembre)."
+  },
+  {
+   "id": "p08c",
+   "date": "2026-12-10",
+   "label": "Jeudi 10 déc.",
+   "type": "Reel",
+   "title": "Mon vrai frigo · batch cooking",
+   "media": [
+    "/home/claude/ingrid/light/p_frigo.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/p_frigo.jpg",
+   "caption": "Mon vrai frigo, sans mise en scène 😄\n\nPas besoin d'un frigo parfait pour bien manger : juste de quelques bases préparées à l'avance.\n\nMes 5 bases batch cooking :\n1. Une heure le dimanche\n2. Une base cuite d'avance (quinoa, riz, légumineuses)\n3. Des légumes prêts à croquer\n4. Des protéines faciles\n5. De quoi assaisonner vite\n\nEnregistrez pour dimanche prochain 📌 et dites-moi en commentaire votre base préférée !\nBesoin d'aide pour vous organiser ? Écrivez INFO en message.\n\n#batchcooking #mealprep #mangersain #troyes #energeticienne",
+   "tip": "🎵 Ajoute une musique au moment de publier (la vidéo est sans son). C'est un dimanche, le jour idéal pour ce sujet !"
   },
   {
    "id": "s10",
@@ -943,9 +895,26 @@
    "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
   },
   {
-   "id": "p12c",
+   "id": "p10",
    "date": "2026-12-12",
    "label": "Samedi 12 déc.",
+   "type": "Carrousel",
+   "title": "Avis clients",
+   "media": [
+    "/home/claude/ingrid/v2/carrousels/AVIS-1.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-2.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-3.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-4.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-5.jpg",
+    "/home/claude/ingrid/v2/carrousels/AVIS-6.jpg"
+   ],
+   "caption": "Ils m'ont fait confiance 🌿\nÀ votre tour ? Écrivez INFO en message privé.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
+  },
+  {
+   "id": "p12c",
+   "date": "2026-12-14",
+   "label": "Lundi 14 déc.",
    "type": "Reel",
    "title": "Recette : fondant au chocolat sans farine",
    "media": [
@@ -956,9 +925,22 @@
    "tip": "Ajoute une musique douce dans Instagram avant de publier. Pour la couverture, choisis l'image avec le titre."
   },
   {
+   "id": "p09b",
+   "date": "2026-12-15",
+   "label": "Mardi 15 déc.",
+   "type": "Reel",
+   "title": "Ma pépite : les briochettes",
+   "media": [
+    "/home/claude/ingrid/light/p_bri.mp4"
+   ],
+   "cover": "/home/claude/ingrid/light/p_bri.jpg",
+   "caption": "Ma pépite de gourmandise 🍫 des briochettes sans gluten et sans lactose, prêtes en 20 minutes\n\nPour 6 briochettes :\n• 3 œufs\n• 150 g de poudre de lait d'amande\n• ½ c. à café de bicarbonate\n• 70 g de pépites de chocolat noir 70 %\n\nMélangez tout sauf le chocolat, ajoutez les pépites, répartissez dans 6 moules huilés, puis 15 à 17 min au four à 180 °C.\nPerles de sucre en déco pour les gourmands !\n\nEnregistrez la recette 📌 et dites-moi en commentaire si vous la testez !\n\n#recettesaine #sansgluten #sanslactose #gouterhealthy #troyes",
+   "tip": "🎵 Ajoute une musique entraînante au moment de publier (la vidéo est sans son). La dernière image avec la recette reste 6 secondes."
+  },
+  {
    "id": "p12",
-   "date": "2026-12-14",
-   "label": "Lundi 14 déc.",
+   "date": "2026-12-16",
+   "label": "Mercredi 16 déc.",
    "type": "Reel",
    "title": "EFT et magnétisme à distance",
    "media": [
@@ -970,8 +952,8 @@
   },
   {
    "id": "p12b",
-   "date": "2026-12-15",
-   "label": "Mardi 15 déc.",
+   "date": "2026-12-18",
+   "label": "Vendredi 18 déc.",
    "type": "Carrousel",
    "title": "Mon menu de Noël",
    "media": [
@@ -989,6 +971,24 @@
    "cover": "/home/claude/ingrid/v3/menu_noel/1.jpg",
    "caption": "Mon menu de Noël 🎄 léger, gourmand et fait maison\n\nEntrées : tartare de saumon ou carpaccio de Saint-Jacques au fruit de la passion, et quelques huîtres\nPlats : volaille rôtie au beurre truffé, ou filets de dorade et tagliatelles de légumes\nDesserts : pavlova aux fruits rouges, fondant au chocolat ou flan aux fruits rouges\n\nToutes les recettes sont dans le carrousel 👉\nEnregistrez ce post pour le retrouver le jour J 📌 et envoyez-le à celle qui cuisine pour Noël !\n\nEnvie d'idées adaptées à vos besoins ? Écrivez INFO en message.\n\n#menudenoel #recettesaines #noel #troyes #energeticienne",
    "tip": "Sélectionne les 10 images dans l'ordre et publie-les en « Publication » (pas en Reel). Tu peux le republier en story le 20 décembre."
+  },
+  {
+   "id": "p06b",
+   "date": "2026-12-20",
+   "label": "Dimanche 20 déc.",
+   "type": "Carrousel",
+   "title": "La stabilisation",
+   "media": [
+    "/home/claude/ingrid/v3/carrousel_stabilisation/1.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/2.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/3.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/4.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/5.jpg",
+    "/home/claude/ingrid/v3/carrousel_stabilisation/6.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/carrousel_stabilisation/1.jpg",
+   "caption": "Objectif atteint… et maintenant ? 🌿\n\nCette année encore, beaucoup de mes clientes s'arrêtent dès qu'elles ont atteint leur objectif. Et quelques mois plus tard, je les revois avec une petite reprise.\n\nAtteindre son objectif, c'est la moitié du chemin. La stabilisation, c'est ce qui vous aide à le garder :\n• on refait le point sur la nutrition et vos besoins réels\n• on réintègre vos envies, sereinement\n• on continue les séances énergétiques, une tous les 15 jours\n\nSa durée ? Autant de temps que pour atteindre votre objectif. Par exemple : objectif atteint en 3 mois avec 12 séances, puis 3 mois de stabilisation avec 6 séances.\n\nVous arrivez au bout de votre cure ? On en parle à votre prochaine séance 💛\nÉcrivez INFO en message ou appelez-moi au 06 48 12 27 14.\n\nEnregistrez ce post pour le retrouver 📌\n\n#luxopuncture #stabilisation #pertedepoids #energeticienne #bienetre #troyes #aube #saintparresauxtertres",
+   "tip": "Fais glisser pour voir les 6 images et sélectionne-les dans l'ordre. Tu peux le publier quand tu veux, c'est une proposition de date."
   },
   {
    "id": "p12d",
