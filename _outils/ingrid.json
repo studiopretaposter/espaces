@@ -240,19 +240,17 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
-   "id": "l00",
+   "id": "p01",
    "date": "2026-11-19",
-   "label": "Jeudi 19 nov. · ta nouvelle identité",
-   "type": "Logo",
-   "title": "Ton nouveau logo",
+   "label": "Jeudi 19 nov.",
+   "type": "Reel",
+   "title": "Est-ce que ça marche vraiment",
    "media": [
-    "/home/claude/ingrid/v3/logo/Logo_A_or_sur_vert_tendre.jpg",
-    "/home/claude/ingrid/v3/logo/Logo_B_or_sur_ivoire.jpg",
-    "/home/claude/ingrid/v3/logo/Logo_C_ivoire_sur_sauge.jpg",
-    "/home/claude/ingrid/v3/profil/Photo_de_profil.jpg"
+    "/home/claude/ingrid/light/p01.mp4"
    ],
-   "caption": "",
-   "tip": "Rien à publier ici : ce sont tes logos. A (or sur vert tendre) = ton logo principal. C (ivoire sur sauge) = ta version foncée pour certaines stories. Enregistre-les dans ta galerie avec le bouton ci-dessous. Pour une imprimeuse (cartes, enseigne), demande-moi les fichiers vectoriels : je te les envoie."
+   "caption": "« Est-ce que ça marche vraiment ? » 🤔\nC'est LA question qu'on me pose. Et je préfère vous répondre franchement : il n'y a pas de méthode miracle.\nMon métier, depuis 12 ans : aider les femmes à se sentir plus légères, dans leur corps comme dans leur tête, sans régime privatif et avec un vrai suivi. Mon rôle, c'est de vous soutenir et de vous donner les bons outils. Le vôtre, c'est de vous impliquer. Et ensemble, on avance 🌿\nVous vous posez la question ? Écrivez-moi INFO en message privé, je vous réponds avec plaisir.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p01.jpg"
   },
   {
    "id": "p00b",
@@ -268,17 +266,19 @@
    "tip": "Ta vidéo, avec les sous-titres qui défilent. Ajoute une musique très douce (volume bas) ou pas de musique, et partage-la en story."
   },
   {
-   "id": "p01",
+   "id": "l00",
    "date": "2026-11-19",
-   "label": "Jeudi 19 nov.",
-   "type": "Reel",
-   "title": "Est-ce que ça marche vraiment",
+   "label": "Jeudi 19 nov. · ta nouvelle identité",
+   "type": "Logo",
+   "title": "Ton nouveau logo",
    "media": [
-    "/home/claude/ingrid/light/p01.mp4"
+    "/home/claude/ingrid/v3/logo/Logo_A_or_sur_vert_tendre.jpg",
+    "/home/claude/ingrid/v3/logo/Logo_B_or_sur_ivoire.jpg",
+    "/home/claude/ingrid/v3/logo/Logo_C_ivoire_sur_sauge.jpg",
+    "/home/claude/ingrid/v3/profil/Photo_de_profil.jpg"
    ],
-   "caption": "« Est-ce que ça marche vraiment ? » 🤔\nC'est LA question qu'on me pose. Et je préfère vous répondre franchement : il n'y a pas de méthode miracle.\nMon métier, depuis 12 ans : aider les femmes à se sentir plus légères, dans leur corps comme dans leur tête, sans régime privatif et avec un vrai suivi. Mon rôle, c'est de vous soutenir et de vous donner les bons outils. Le vôtre, c'est de vous impliquer. Et ensemble, on avance 🌿\nVous vous posez la question ? Écrivez-moi INFO en message privé, je vous réponds avec plaisir.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p01.jpg"
+   "caption": "",
+   "tip": "Rien à publier ici : ce sont tes logos. A (or sur vert tendre) = ton logo principal. C (ivoire sur sauge) = ta version foncée pour certaines stories. Enregistre-les dans ta galerie avec le bouton ci-dessous. Pour une imprimeuse (cartes, enseigne), demande-moi les fichiers vectoriels : je te les envoie."
   },
   {
    "id": "p02",
@@ -499,32 +499,6 @@
    "tip": "Publie les 6 images dans l’ordre (une par une si Instagram les mélange). Partage ensuite le post en story."
   },
   {
-   "id": "p06",
-   "date": "2026-11-30",
-   "label": "Lundi 30 nov.",
-   "type": "Reel",
-   "title": "Retrouver la paix intérieure",
-   "media": [
-    "/home/claude/ingrid/light/p06.mp4"
-   ],
-   "caption": "Le bien-être intérieur, c'est un chemin 🌿\nOn ne chasse pas le négatif d'un coup : on ajoute un peu de positif chaque jour, goutte après goutte.\nC'est ce que je vous propose en séance d'EFT ou de magnétisme, au cabinet ou à distance.\nVous traversez une période chargée ? Écrivez-moi INFO.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p06.jpg"
-  },
-  {
-   "id": "s05b",
-   "date": "2026-11-30",
-   "label": "Les lundis 30 nov., 7 et 14 déc.",
-   "type": "Story",
-   "title": "Stop tabac à 150 €",
-   "media": [
-    "/home/claude/ingrid/v3/tabac/story.jpg"
-   ],
-   "cover": "/home/claude/ingrid/v3/tabac/story.jpg",
-   "caption": "Tu peux ajouter le sticker « Questions » ou le lien vers ton WhatsApp.",
-   "tip": "À republier chaque lundi jusqu'à tes vacances. Quand quelqu'un t'écrit « TABAC », tu as ton client à rappeler 😉"
-  },
-  {
    "id": "p05t",
    "date": "2026-11-30",
    "label": "Dès que la maman a dit oui",
@@ -547,6 +521,75 @@
    ],
    "caption": "",
    "tip": "Ajoute un sticker « Message » ou « Lien » vers ta prise de RDV."
+  },
+  {
+   "id": "s05b",
+   "date": "2026-11-30",
+   "label": "Les lundis 30 nov., 7 et 14 déc.",
+   "type": "Story",
+   "title": "Stop tabac à 150 €",
+   "media": [
+    "/home/claude/ingrid/v3/tabac/story.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/tabac/story.jpg",
+   "caption": "Tu peux ajouter le sticker « Questions » ou le lien vers ton WhatsApp.",
+   "tip": "À republier chaque lundi jusqu'à tes vacances. Quand quelqu'un t'écrit « TABAC », tu as ton client à rappeler 😉"
+  },
+  {
+   "id": "p06",
+   "date": "2026-11-30",
+   "label": "Lundi 30 nov.",
+   "type": "Reel",
+   "title": "Retrouver la paix intérieure",
+   "media": [
+    "/home/claude/ingrid/light/p06.mp4"
+   ],
+   "caption": "Le bien-être intérieur, c'est un chemin 🌿\nOn ne chasse pas le négatif d'un coup : on ajoute un peu de positif chaque jour, goutte après goutte.\nC'est ce que je vous propose en séance d'EFT ou de magnétisme, au cabinet ou à distance.\nVous traversez une période chargée ? Écrivez-moi INFO.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p06.jpg"
+  },
+  {
+   "id": "sm12",
+   "date": "2026-12-01",
+   "label": "Du 1er au 31 décembre · 1 par jour",
+   "type": "Story",
+   "title": "Mes mantras de décembre",
+   "media": [
+    "/home/claude/ingrid/v3/mantras/01.jpg",
+    "/home/claude/ingrid/v3/mantras/02.jpg",
+    "/home/claude/ingrid/v3/mantras/03.jpg",
+    "/home/claude/ingrid/v3/mantras/04.jpg",
+    "/home/claude/ingrid/v3/mantras/05.jpg",
+    "/home/claude/ingrid/v3/mantras/06.jpg",
+    "/home/claude/ingrid/v3/mantras/07.jpg",
+    "/home/claude/ingrid/v3/mantras/08.jpg",
+    "/home/claude/ingrid/v3/mantras/09.jpg",
+    "/home/claude/ingrid/v3/mantras/10.jpg",
+    "/home/claude/ingrid/v3/mantras/11.jpg",
+    "/home/claude/ingrid/v3/mantras/12.jpg",
+    "/home/claude/ingrid/v3/mantras/13.jpg",
+    "/home/claude/ingrid/v3/mantras/14.jpg",
+    "/home/claude/ingrid/v3/mantras/15.jpg",
+    "/home/claude/ingrid/v3/mantras/16.jpg",
+    "/home/claude/ingrid/v3/mantras/17.jpg",
+    "/home/claude/ingrid/v3/mantras/18.jpg",
+    "/home/claude/ingrid/v3/mantras/19.jpg",
+    "/home/claude/ingrid/v3/mantras/20.jpg",
+    "/home/claude/ingrid/v3/mantras/21.jpg",
+    "/home/claude/ingrid/v3/mantras/22.jpg",
+    "/home/claude/ingrid/v3/mantras/23.jpg",
+    "/home/claude/ingrid/v3/mantras/24.jpg",
+    "/home/claude/ingrid/v3/mantras/25.jpg",
+    "/home/claude/ingrid/v3/mantras/26.jpg",
+    "/home/claude/ingrid/v3/mantras/27.jpg",
+    "/home/claude/ingrid/v3/mantras/28.jpg",
+    "/home/claude/ingrid/v3/mantras/29.jpg",
+    "/home/claude/ingrid/v3/mantras/30.jpg",
+    "/home/claude/ingrid/v3/mantras/31.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/mantras/01.jpg",
+   "caption": "Rien à écrire : publie simplement le mantra du jour en story. Tu peux ajouter une musique douce.",
+   "tip": "Chaque image porte sa date (1 = 1er décembre, 2 = 2 décembre…). Tu peux les enregistrer toutes d'un coup dans tes photos, puis en publier une chaque matin. Pense à créer une story à la une « Mantras »."
   },
   {
    "id": "p06r",
@@ -610,49 +653,6 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
-   "id": "sm12",
-   "date": "2026-12-01",
-   "label": "Du 1er au 31 décembre · 1 par jour",
-   "type": "Story",
-   "title": "Mes mantras de décembre",
-   "media": [
-    "/home/claude/ingrid/v3/mantras/01.jpg",
-    "/home/claude/ingrid/v3/mantras/02.jpg",
-    "/home/claude/ingrid/v3/mantras/03.jpg",
-    "/home/claude/ingrid/v3/mantras/04.jpg",
-    "/home/claude/ingrid/v3/mantras/05.jpg",
-    "/home/claude/ingrid/v3/mantras/06.jpg",
-    "/home/claude/ingrid/v3/mantras/07.jpg",
-    "/home/claude/ingrid/v3/mantras/08.jpg",
-    "/home/claude/ingrid/v3/mantras/09.jpg",
-    "/home/claude/ingrid/v3/mantras/10.jpg",
-    "/home/claude/ingrid/v3/mantras/11.jpg",
-    "/home/claude/ingrid/v3/mantras/12.jpg",
-    "/home/claude/ingrid/v3/mantras/13.jpg",
-    "/home/claude/ingrid/v3/mantras/14.jpg",
-    "/home/claude/ingrid/v3/mantras/15.jpg",
-    "/home/claude/ingrid/v3/mantras/16.jpg",
-    "/home/claude/ingrid/v3/mantras/17.jpg",
-    "/home/claude/ingrid/v3/mantras/18.jpg",
-    "/home/claude/ingrid/v3/mantras/19.jpg",
-    "/home/claude/ingrid/v3/mantras/20.jpg",
-    "/home/claude/ingrid/v3/mantras/21.jpg",
-    "/home/claude/ingrid/v3/mantras/22.jpg",
-    "/home/claude/ingrid/v3/mantras/23.jpg",
-    "/home/claude/ingrid/v3/mantras/24.jpg",
-    "/home/claude/ingrid/v3/mantras/25.jpg",
-    "/home/claude/ingrid/v3/mantras/26.jpg",
-    "/home/claude/ingrid/v3/mantras/27.jpg",
-    "/home/claude/ingrid/v3/mantras/28.jpg",
-    "/home/claude/ingrid/v3/mantras/29.jpg",
-    "/home/claude/ingrid/v3/mantras/30.jpg",
-    "/home/claude/ingrid/v3/mantras/31.jpg"
-   ],
-   "cover": "/home/claude/ingrid/v3/mantras/01.jpg",
-   "caption": "Rien à écrire : publie simplement le mantra du jour en story. Tu peux ajouter une musique douce.",
-   "tip": "Chaque image porte sa date (1 = 1er décembre, 2 = 2 décembre…). Tu peux les enregistrer toutes d'un coup dans tes photos, puis en publier une chaque matin. Pense à créer une story à la une « Mantras »."
-  },
-  {
    "id": "p07",
    "date": "2026-12-02",
    "label": "Mercredi 2 déc.",
@@ -686,19 +686,6 @@
    "tip": "Publie les 4 images en « Publication ». Partage-le aussi en story le jour même."
   },
   {
-   "id": "s06b",
-   "date": "2026-12-03",
-   "label": "Les jeudis 3, 10 et 17 déc.",
-   "type": "Story",
-   "title": "Story offre de Noël",
-   "media": [
-    "/home/claude/ingrid/v3/offre_noel/story.jpg"
-   ],
-   "cover": "/home/claude/ingrid/v3/offre_noel/story.jpg",
-   "caption": "Ajoute le sticker « Lien » vers ton WhatsApp ou le sticker « Questions » si tu veux.",
-   "tip": "À republier chaque jeudi jusqu'à tes vacances (3, 10 et 17 décembre)."
-  },
-  {
    "id": "s07",
    "date": "2026-12-03",
    "label": "Jeudi 3 déc.",
@@ -725,6 +712,19 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
+   "id": "s06b",
+   "date": "2026-12-03",
+   "label": "Les jeudis 3, 10 et 17 déc.",
+   "type": "Story",
+   "title": "Story offre de Noël",
+   "media": [
+    "/home/claude/ingrid/v3/offre_noel/story.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/offre_noel/story.jpg",
+   "caption": "Ajoute le sticker « Lien » vers ton WhatsApp ou le sticker « Questions » si tu veux.",
+   "tip": "À republier chaque jeudi jusqu'à tes vacances (3, 10 et 17 décembre)."
+  },
+  {
    "id": "p08",
    "date": "2026-12-04",
    "label": "Vendredi 4 déc.",
@@ -736,6 +736,34 @@
    "caption": "Vous hésitez à franchir le pas ? Voici comment ça se passe, étape par étape 🌿\nPas de jugement, pas de pression : on prend le temps.\nÉcrivez INFO en message privé pour en parler.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
    "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
    "cover": "/home/claude/ingrid/light/p08.jpg"
+  },
+  {
+   "id": "cc1",
+   "date": "2026-12-04",
+   "label": "Vendredi 4 déc. · 18h",
+   "type": "Carrousel",
+   "title": "Concours de Noël : 3 soins à gagner",
+   "media": [
+    "/home/claude/ingrid/v3/concours/1.jpg",
+    "/home/claude/ingrid/v3/concours/2.jpg",
+    "/home/claude/ingrid/v3/concours/3.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/concours/1.jpg",
+   "caption": "🎁 CONCOURS DE NOËL : 3 soins à gagner !\n\nPour finir l'année en douceur, j'ai envie de vous gâter. Trois d'entre vous vont gagner un soin au cabinet :\n1re gagnante : un massage relaxant de 45 minutes (valeur 90 €)\n2e gagnante : une séance d'EFT (valeur 80 €)\n3e gagnante : une séance de magnétisme (valeur 50 €)\n\nPour participer :\n1. Abonnez-vous à @franz_ingrid_energeticienne\n2. Aimez cette publication\n3. Commentez en identifiant une amie qui mérite un moment rien que pour elle\n\nTirage au sort le vendredi 18 décembre au soir, je vous annonce les gagnantes en story ✨\n\nRèglement : concours gratuit, sans obligation d'achat, ouvert du 4 au 17 décembre 2026 à 23h59, réservé aux personnes majeures résidant en France. Une participation par personne. Les gagnantes sont tirées au sort parmi les commentaires et contactées par message privé. Lots non échangeables contre de l'argent. Ce concours n'est ni organisé ni parrainé par Instagram.\n\n#concoursnoel #energeticienne #massage #eft #magnetisme",
+   "tip": "Publie les 3 images dans l'ordre, puis épingle le post en haut de ton profil jusqu'au tirage. Fin des participations le jeudi 17 à 23h59, tirage le vendredi 18 au soir."
+  },
+  {
+   "id": "cc2",
+   "date": "2026-12-04",
+   "label": "Vendredi 4 déc. · 18h30",
+   "type": "Story",
+   "title": "Story : annonce du concours",
+   "media": [
+    "/home/claude/ingrid/v3/concours/story.jpg"
+   ],
+   "cover": "/home/claude/ingrid/v3/concours/story.jpg",
+   "caption": "",
+   "tip": "Ajoute le sticker « Lien » ou partage directement ton post concours par-dessus. Republie-la le 11 et le 16 décembre pour relancer."
   },
   {
    "id": "p08b",
