@@ -712,6 +712,19 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
+   "id": "cc0",
+   "date": "2026-12-03",
+   "label": "Jeudi 3 déc. · 18h",
+   "type": "Story",
+   "title": "Story teaser : demain, le concours",
+   "media": [
+    "/home/claude/ingrid/v3/concours/story_teaser_veille.mp4"
+   ],
+   "cover": "/home/claude/livraison/posters/ingrid_teaser_concours.jpg",
+   "caption": "",
+   "tip": "Ajoute une musique de Noël depuis Instagram et un sticker « Compte à rebours » réglé sur vendredi 18h : tes abonnés recevront une notification à l'ouverture."
+  },
+  {
    "id": "s06b",
    "date": "2026-12-03",
    "label": "Les jeudis 3, 10 et 17 déc.",
