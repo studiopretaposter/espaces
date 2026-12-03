@@ -133,6 +133,18 @@
    "tip": "Ajoute un sticker « compte à rebours » ou « lieu : Fessenheim »."
   },
   {
+   "id": "p05",
+   "date": "2026-11-20",
+   "label": "Du vendredi 20 au dimanche 22 nov.",
+   "type": "Story",
+   "title": "Je suis au marché",
+   "media": [
+    "/home/claude/cecile/out/Stories/2_Jour_J_stand.jpg"
+   ],
+   "caption": "",
+   "tip": "À republier chaque jour de marché, avec le sticker « lieu »."
+  },
+  {
    "id": "p04",
    "date": "2026-11-20",
    "label": "Vendredi 20 nov.",
@@ -144,18 +156,6 @@
    "caption": "C'est parti pour la saison des marchés de Noël ! 🎄\n\nBienvenue sur mon stand ! Vestes customisées, chemises, bijoux en cravate… que des pièces uniques ✂️\n\nVenez me faire un petit coucou, ça me ferait trop plaisir !\n\n📍 Fessenheim : 20, 21 et 22 novembre\n📍 Kingersheim : 27, 28 et 29 novembre\n📍 Studio 42, Mulhouse : du 1er au 6 décembre\n📍 Kembs : 12 et 13 décembre\n\n#customchic #cecilethouvenin #customisation #creationunique #secondemain #vesteunique #faitmain #alsace #hautrhin #marchedenoel",
    "tip": "🎵 Musique à ajouter en publiant. Pendant le marché, filme 2 ou 3 petites stories de ton stand (voir les idées dans le guide).",
    "cover": "/home/claude/cecile/light/r03.jpg"
-  },
-  {
-   "id": "p05",
-   "date": "2026-11-20",
-   "label": "Du vendredi 20 au dimanche 22 nov.",
-   "type": "Story",
-   "title": "Je suis au marché",
-   "media": [
-    "/home/claude/cecile/out/Stories/2_Jour_J_stand.jpg"
-   ],
-   "caption": "",
-   "tip": "À republier chaque jour de marché, avec le sticker « lieu »."
   },
   {
    "id": "p06",
@@ -237,6 +237,35 @@
    "tip": "Sticker « compte à rebours » ou « lieu : Kingersheim »."
   },
   {
+   "id": "s42c",
+   "date": "2026-11-26",
+   "label": "Jeudi 26 nov.",
+   "type": "Carrousel",
+   "title": "Rendez-vous au Studio 42",
+   "media": [
+    "/home/claude/cecile/studio42v2/Carrousel – 1.jpg",
+    "/home/claude/cecile/studio42v2/Carrousel – 2.jpg",
+    "/home/claude/cecile/studio42v2/Carrousel – 3.jpg",
+    "/home/claude/cecile/studio42v2/Carrousel – 4.jpg",
+    "/home/claude/cecile/studio42v2/Carrousel – 5.jpg",
+    "/home/claude/cecile/studio42v2/Carrousel – 6.jpg"
+   ],
+   "caption": "Grande nouvelle : du 1er au 6 décembre, je m'installe au Studio 42 ✨\n\nUn magasin éphémère en plein centre-ville de Mulhouse, à quelques mètres du marché de Noël.\n\nVous y trouverez mes vestes customisées, mes chemises et mes bijoux en cravate, tous des pièces uniques faites main.\n\nEt surtout : apportez votre veste, je la customise sur place, devant vous.\n\n📍 Studio 42, 1 rue Henriette, Mulhouse\n📅 Du mardi 1er au dimanche 6 décembre (ouvert aussi le dimanche après-midi)\n\nEnregistrez ce post pour ne pas oublier, et partagez-le à une amie qui cherche un cadeau original.\n\n#mulhouse #marchedenoelmulhouse #customisation #piecesunique #faitmain #ideecadeau #upcycling",
+   "tip": "🎵 Musique à ajouter en publiant. Sélectionne les 6 images dans l'ordre."
+  },
+  {
+   "id": "p13",
+   "date": "2026-11-27",
+   "label": "Du vendredi 27 au dimanche 29 nov.",
+   "type": "Story",
+   "title": "Je suis au marché",
+   "media": [
+    "/home/claude/cecile/out/Stories/2_Jour_J_stand.jpg"
+   ],
+   "caption": "",
+   "tip": "Chaque jour de marché, avec le sticker « lieu »."
+  },
+  {
    "id": "p12",
    "date": "2026-11-27",
    "label": "Vendredi 27 nov.",
@@ -252,18 +281,6 @@
    ],
    "caption": "Vous cherchez un cadeau qu'elle ne trouvera nulle part ailleurs ? 🎁\n\nUne veste customisée, c'est une pièce unique : il n'en existe qu'une seule au monde ✨\n\nEt pour celles qui aiment les détails, il y a aussi mes bijoux en cravate 💎\n\n💶 Mes vestes vont de 50 à 90 €\n📍 Venez les découvrir sur mes marchés de Noël, ou écrivez-moi en message privé 💌\n\n#customchic #cecilethouvenin #customisation #creationunique #secondemain #vesteunique #faitmain #alsace #hautrhin #ideecadeau #cadeaunoel #cadeauunique",
    "tip": "🎵 Musique à ajouter en publiant. Partage ce carrousel en story avec le sticker « lien » ou « mention »."
-  },
-  {
-   "id": "p13",
-   "date": "2026-11-27",
-   "label": "Du vendredi 27 au dimanche 29 nov.",
-   "type": "Story",
-   "title": "Je suis au marché",
-   "media": [
-    "/home/claude/cecile/out/Stories/2_Jour_J_stand.jpg"
-   ],
-   "caption": "",
-   "tip": "Chaque jour de marché, avec le sticker « lieu »."
   },
   {
    "id": "p14",
@@ -307,6 +324,30 @@
    "caption": "POV : je customise votre veste ✂️\n\nBroderies, dentelle, petits détails… voilà à quoi ressemblent mes journées derrière ma machine 🧵\n\nEt cette semaine, c'est vous qui choisissez ! Du 1er au 6 décembre, je suis au Studio 42, 1 rue Henriette à Mulhouse : apportez votre veste, je la customise sur place 🥰\n\n#customchic #cecilethouvenin #customisation #creationunique #secondemain #vesteunique #faitmain #alsace #hautrhin #mulhouse #studio42 #coulisses",
    "tip": "🎵 Musique à ajouter en publiant. Le même jour, publie aussi la story « C'est demain ! ».",
    "cover": "/home/claude/cecile/light/r07.jpg"
+  },
+  {
+   "id": "s42a",
+   "date": "2026-11-30",
+   "label": "Lundi 30 nov.",
+   "type": "Story",
+   "title": "C'est demain !",
+   "media": [
+    "/home/claude/cecile/studio42v2/Story 30 nov – C'est demain.jpg"
+   ],
+   "caption": "",
+   "tip": "Ajoute un sticker « compte à rebours » (mardi 1er décembre) en haut de la story."
+  },
+  {
+   "id": "s42b",
+   "date": "2026-12-01",
+   "label": "Les 1er, 2 et 4 déc.",
+   "type": "Story",
+   "title": "En ce moment au Studio 42",
+   "media": [
+    "/home/claude/cecile/studio42v2/Story 1er au 5 déc – En ce moment.jpg"
+   ],
+   "caption": "",
+   "tip": "À remettre chaque matin, avec le sticker « lieu : Mulhouse ». Et si tu peux, une petite photo de ton stand en plus !"
   },
   {
    "id": "p18",
@@ -365,6 +406,36 @@
    "tip": "Ajoute un sticker « sondage » : Rose / Carreaux."
   },
   {
+   "id": "g1",
+   "date": "2026-12-04",
+   "label": "Vendredi 4 déc.",
+   "type": "Reel",
+   "title": "Je vous fais visiter (Studio 42)",
+   "media": [
+    "/home/claude/cecile/groupes/reel_visite_studio42.mp4"
+   ],
+   "cover": "/home/claude/cecile/groupes/reel_visite_studio42.jpg",
+   "caption": "Je vous fais visiter ma boutique éphémère ? 🎄\nEn plein centre-ville de Mulhouse, au Studio 42 : vestes customisées, bijoux en cravate, pièces uniques… et je customise votre veste sur place 🧵\n📍 1 rue Henriette, Mulhouse, jusqu'à dimanche 6 décembre (ouvert aussi dimanche après-midi)\n\n#Mulhouse #CustomChic #faitmain #secondemain #ideecadeau",
+   "tip": "À publier en reel sur Instagram, en ajoutant une musique douce et joyeuse. Coche « Partager aussi sur Facebook »."
+  },
+  {
+   "id": "g2",
+   "date": "2026-12-04",
+   "label": "Vendredi 4 déc.",
+   "type": "Post Facebook (groupes)",
+   "title": "Groupes Facebook de Mulhouse",
+   "media": [
+    "/home/claude/cecile/groupes/post/1.jpg",
+    "/home/claude/cecile/groupes/post/2.jpg",
+    "/home/claude/cecile/groupes/post/3.jpg",
+    "/home/claude/cecile/groupes/post/4.jpg",
+    "/home/claude/cecile/groupes/post/5.jpg"
+   ],
+   "cover": "/home/claude/cecile/groupes/post/1.jpg",
+   "caption": "Bonjour à tous 👋\nJe suis Cécile, créatrice de Custom Chic : je donne une seconde vie aux vestes et vêtements en les customisant, pour en faire des pièces uniques.\nJusqu'à dimanche 6 décembre, je suis au Studio 42, 1 rue Henriette à Mulhouse, en plein centre-ville. Apportez votre veste, je la customise sur place 🧵\nUne vraie idée cadeau pour Noël 🎁 Ouvert aussi dimanche après-midi.\nAu plaisir de vous rencontrer !",
+   "tip": "À publier depuis ton profil Facebook dans 3 ou 4 groupes de Mulhouse (tape « Mulhouse » dans la recherche Facebook) : les 5 images avec ce texte."
+  },
+  {
    "id": "p22",
    "date": "2026-12-05",
    "label": "Samedi 5 déc.",
@@ -375,6 +446,44 @@
    ],
    "caption": "",
    "tip": "Ajoute le sticker « questions » juste en dessous. Réponds en story aux meilleures réponses !"
+  },
+  {
+   "id": "g3",
+   "date": "2026-12-05",
+   "label": "Samedi 5 déc.",
+   "type": "Reel",
+   "title": "Dans les coulisses (Studio 42)",
+   "media": [
+    "/home/claude/cecile/groupes/reel_coulisses_studio42.mp4"
+   ],
+   "cover": "/home/claude/cecile/groupes/reel_coulisses_studio42.jpg",
+   "caption": "Dans les coulisses de ma boutique éphémère ✨\nUne veste militaire revisitée, des cravates transformées en bijoux, des écussons brodés… Tout est fait main, et chaque pièce est unique.\n📍 Studio 42, 1 rue Henriette, Mulhouse, jusqu'à dimanche 6 décembre\n\n#Mulhouse #CustomChic #faitmain #bijoucravate #ideecadeau",
+   "tip": "À publier en reel sur Instagram, avec une musique. Coche « Partager aussi sur Facebook »."
+  },
+  {
+   "id": "s42d",
+   "date": "2026-12-06",
+   "label": "Dimanche 6 déc.",
+   "type": "Story",
+   "title": "Dernier jour au Studio 42",
+   "media": [
+    "/home/claude/cecile/studio42v2/Story 6 déc – Dernier jour.jpg"
+   ],
+   "caption": "",
+   "tip": "Ajoute le sticker « lieu : Mulhouse »."
+  },
+  {
+   "id": "g4",
+   "date": "2026-12-06",
+   "label": "Dimanche 6 déc. · le matin",
+   "type": "Post Facebook (groupes)",
+   "title": "Groupes Facebook : dernier jour",
+   "media": [
+    "/home/claude/cecile/groupes/reel_visite_studio42.mp4"
+   ],
+   "cover": "/home/claude/cecile/groupes/reel_visite_studio42.jpg",
+   "caption": "Dernier jour aujourd'hui au Studio 42 ! 🎄\nJe vous fais visiter ? Pièces uniques, bijoux en cravate, vestes customisées… et customisation sur place 🧵\nJe vous attends cet après-midi au 1 rue Henriette, à Mulhouse.",
+   "tip": "À publier dimanche matin dans les mêmes groupes Facebook : la vidéo de la visite avec ce texte."
   },
   {
    "id": "p23",
@@ -455,59 +564,6 @@
    ],
    "caption": "",
    "tip": "Chaque jour de marché, avec le sticker « lieu »."
-  },
-  {
-   "id": "s42c",
-   "date": "2026-11-26",
-   "label": "Jeudi 26 nov.",
-   "type": "Carrousel",
-   "title": "Rendez-vous au Studio 42",
-   "media": [
-    "/home/claude/cecile/studio42v2/Carrousel – 1.jpg",
-    "/home/claude/cecile/studio42v2/Carrousel – 2.jpg",
-    "/home/claude/cecile/studio42v2/Carrousel – 3.jpg",
-    "/home/claude/cecile/studio42v2/Carrousel – 4.jpg",
-    "/home/claude/cecile/studio42v2/Carrousel – 5.jpg",
-    "/home/claude/cecile/studio42v2/Carrousel – 6.jpg"
-   ],
-   "caption": "Grande nouvelle : du 1er au 6 décembre, je m'installe au Studio 42 ✨\n\nUn magasin éphémère en plein centre-ville de Mulhouse, à quelques mètres du marché de Noël.\n\nVous y trouverez mes vestes customisées, mes chemises et mes bijoux en cravate, tous des pièces uniques faites main.\n\nEt surtout : apportez votre veste, je la customise sur place, devant vous.\n\n📍 Studio 42, 1 rue Henriette, Mulhouse\n📅 Du mardi 1er au dimanche 6 décembre (ouvert aussi le dimanche après-midi)\n\nEnregistrez ce post pour ne pas oublier, et partagez-le à une amie qui cherche un cadeau original.\n\n#mulhouse #marchedenoelmulhouse #customisation #piecesunique #faitmain #ideecadeau #upcycling",
-   "tip": "🎵 Musique à ajouter en publiant. Sélectionne les 6 images dans l'ordre."
-  },
-  {
-   "id": "s42a",
-   "date": "2026-11-30",
-   "label": "Lundi 30 nov.",
-   "type": "Story",
-   "title": "C'est demain !",
-   "media": [
-    "/home/claude/cecile/studio42v2/Story 30 nov – C'est demain.jpg"
-   ],
-   "caption": "",
-   "tip": "Ajoute un sticker « compte à rebours » (mardi 1er décembre) en haut de la story."
-  },
-  {
-   "id": "s42b",
-   "date": "2026-12-01",
-   "label": "Du mardi 1er au samedi 5 déc.",
-   "type": "Story",
-   "title": "En ce moment au Studio 42",
-   "media": [
-    "/home/claude/cecile/studio42v2/Story 1er au 5 déc – En ce moment.jpg"
-   ],
-   "caption": "",
-   "tip": "À remettre chaque matin, avec le sticker « lieu : Mulhouse ». Et si tu peux, une petite photo de ton stand en plus !"
-  },
-  {
-   "id": "s42d",
-   "date": "2026-12-06",
-   "label": "Dimanche 6 déc.",
-   "type": "Story",
-   "title": "Dernier jour au Studio 42",
-   "media": [
-    "/home/claude/cecile/studio42v2/Story 6 déc – Dernier jour.jpg"
-   ],
-   "caption": "",
-   "tip": "Ajoute le sticker « lieu : Mulhouse »."
   }
  ]
 }
