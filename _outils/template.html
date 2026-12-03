@@ -186,6 +186,7 @@ const $ = s => document.querySelector(s);
 const C = DATA.client, TU = C.tone !== 'vous';
 const t = (tu, vous) => TU ? tu : vous;
 const esc = s => (s || '').replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+function linkify(t){return esc(t).replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener" style="color:inherit;font-weight:700;word-break:break-all">$1</a>').replace(/\n/g,'<br>')}
 const KEY = 'pap_' + C.slug;
 let done = {}; try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} };
@@ -241,7 +242,7 @@ function card(it) {
     <div class="title">${esc(it.title)}</div>
     ${n ? `<div class="media ${n === 1 ? 'one' : ''}">${media}</div>` : ''}
     ${n > 1 ? `<div class="swipe">← ${t('Fais glisser pour voir les', 'Faites glisser pour voir les')} ${n} images</div>` : ''}
-    ${it.tip ? `<div class="tip">💡 ${esc(it.tip)}</div>` : ''}
+    ${it.tip ? `<div class="tip">💡 ${linkify(it.tip)}</div>` : ''}
     ${it.steps ? `<ol class="seq">${it.steps.map(x => `<li><b>${esc(x.what)}</b>${x.text ? `<br><span>${esc(x.text)}</span>` : ''}</li>`).join('')}</ol>` : ''}
     ${it.caption ? `<div class="cap">${esc(it.caption)}</div>` : ''}
     <div class="steps">
