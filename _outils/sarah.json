@@ -1,0 +1,135 @@
+{
+ "client": {
+  "slug": "sarah",
+  "name": "S'Beauty",
+  "first": "Sarah",
+  "tone": "vous",
+  "intro": "Votre campagne de Noël est prête. Tout est ici : quoi publier, quand, et comment."
+ },
+ "pack": {
+  "name": "Campagne de Noël · Concours Instagram",
+  "delivered": "2026-12-04",
+  "start": "2026-12-06",
+  "end": "2026-12-24",
+  "retouches": "Un dernier ajustement possible avant le lancement : écrivez-moi",
+  "cadre": [
+   [
+    "Ce que vous recevez",
+    [
+     "Le Reel « Merci 2026 », monté à partir de vos publications de l'année",
+     "Le carrousel du concours (2 slides) et sa légende, prête à copier",
+     "5 stories : teaser, annonce, relance 48 h, dernier jour, gagnante",
+     "Le calendrier : quoi publier, et à quelle heure",
+     "Les vidéos sont livrées sans musique : vous ajoutez un son en publiant"
+    ]
+   ],
+   [
+    "Le concours",
+    [
+     "À gagner : un bon cadeau de 100 € sur la prestation de votre choix au salon",
+     "Fin du concours : mercredi 23 décembre 2026 à 18h",
+     "Mention obligatoire, déjà intégrée : jeu gratuit sans obligation d'achat, Instagram n'est ni organisateur ni parrain",
+     "La date d'annonce de la gagnante reste à choisir"
+    ]
+   ],
+   [
+    "Ce qui reste entre vos mains",
+    [
+     "C'est vous qui publiez : je n'accède pas à votre compte",
+     "Répondre aux commentaires et aux messages",
+     "Choisir la gagnante et la prévenir en message privé"
+    ]
+   ]
+  ]
+ },
+ "contact": {
+  "email": "studio.pretaposter@gmail.com",
+  "text": "Un fichier qui ne s'ouvre pas, une étape pas claire, un ajustement ? Écrivez-moi, je vous réponds sous 24 h ouvrées, du lundi au vendredi."
+ },
+ "profile": {
+  "pinned": "Épinglez la publication du concours en haut de votre profil dès sa sortie, le lundi 7 décembre : toutes les stories y renvoient jusqu'au 23 décembre."
+ },
+ "items": [
+  {
+   "id": "s01",
+   "date": "2026-12-06",
+   "label": "Dimanche 6 déc. · 18h",
+   "type": "Reel",
+   "title": "Le Reel « Merci 2026 »",
+   "media": [
+    "/home/claude/kit/reel-merci-2026.mp4"
+   ],
+   "cover": "/home/claude/kit/reel-poster.jpg",
+   "caption": "2026, une année entre vos mains 🤎\n\nMerci pour chaque rendez-vous, pour votre confiance et pour tous ces moments partagés au salon. Vous avez rendu cette année tellement belle.\n\nEt pour Noël, quelque chose se prépare… Rendez-vous demain sur le feed ✨\n\n#prothesisteongulaire #onglestroyes #saintandrelesvergers #nailartfrance",
+   "tip": "🎵 Ajoutez une musique douce et tendance depuis Instagram au moment de publier. Comme couverture, choisissez l'image « Merci pour votre confiance »."
+  },
+  {
+   "id": "s02",
+   "date": "2026-12-06",
+   "label": "Dimanche 6 déc. · 20h",
+   "type": "Story",
+   "title": "La story teaser",
+   "media": [
+    "/home/claude/kit/story-teaser.png"
+   ],
+   "tip": "Ajoutez un sticker « Compte à rebours » sous « Très bientôt sur le feed », réglé sur lundi 7 décembre à 12h."
+  },
+  {
+   "id": "s03",
+   "date": "2026-12-07",
+   "label": "Lundi 7 déc. · 12h",
+   "type": "Carrousel",
+   "title": "La publication du concours",
+   "media": [
+    "/home/claude/kit/carrousel-slide-1.png",
+    "/home/claude/kit/carrousel-slide-2.png"
+   ],
+   "caption": "Un bon cadeau à ouvrir avant Noël 🤎\n\nPour vous remercier de cette belle année à mes côtés, je vous fais gagner un bon cadeau de 100 € à utiliser sur la prestation de votre choix au salon.\n\nPour participer :\n1. Aimez cette publication\n2. Identifiez 3 copines en commentaire. Vous pouvez commenter autant de fois que vous le souhaitez, avec 3 copines par commentaire\n3. Partagez la publication en story en m'identifiant @s_beauty10_\n\nFin du concours le mercredi 23 décembre à 18h.\n\nBonne chance à toutes, et merci d'être là ✨\n\nJeu gratuit sans obligation d'achat. Instagram n'est ni organisateur ni parrain de ce jeu.\n\n#prothesisteongulaire #onglestroyes #saintandrelesvergers #concoursnoel #nailartfrance",
+   "tip": "📌 Publiez les 2 images dans cet ordre, puis épinglez la publication en haut de votre profil."
+  },
+  {
+   "id": "s04",
+   "date": "2026-12-07",
+   "label": "Lundi 7 déc. · 12h15",
+   "type": "Story",
+   "title": "La story d'annonce",
+   "media": [
+    "/home/claude/kit/story-annonce.png"
+   ],
+   "tip": "Ajoutez par-dessus le partage de votre publication du concours (l'icône avion sous le post), pour que l'on puisse participer en un clic."
+  },
+  {
+   "id": "s05",
+   "date": "2026-12-21",
+   "label": "Lundi 21 déc. · 18h",
+   "type": "Story",
+   "title": "La relance « Plus que 48 h »",
+   "media": [
+    "/home/claude/kit/story-relance-48h.png"
+   ],
+   "tip": "Juste après, partagez de nouveau la publication du concours en story."
+  },
+  {
+   "id": "s06",
+   "date": "2026-12-23",
+   "label": "Mercredi 23 déc. · 9h",
+   "type": "Story",
+   "title": "Le dernier jour",
+   "media": [
+    "/home/claude/kit/story-dernier-jour.png"
+   ],
+   "tip": "Ajoutez un sticker « Compte à rebours » réglé sur 18h : le concours se termine ce soir-là à 18h00."
+  },
+  {
+   "id": "s07",
+   "date": "2026-12-24",
+   "label": "Après le 23 déc. 18h · date à choisir",
+   "type": "Story",
+   "title": "L'annonce de la gagnante",
+   "media": [
+    "/home/claude/kit/story-gagnante.png"
+   ],
+   "tip": "Posez un sticker « Mention » avec le pseudo de la gagnante sur la ligne « Bravo », et prévenez-la aussi en message privé."
+  }
+ ]
+}

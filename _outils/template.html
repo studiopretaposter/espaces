@@ -201,7 +201,7 @@ function toast(s) { const el = $('#toast'); el.textContent = s; el.classList.add
 function sheet(title, steps) { $('#shT').textContent = title; $('#shL').innerHTML = steps.map(s => `<li>${s}</li>`).join(''); $('#sheet').classList.add('show'); }
 
 $('#hello').textContent = `Bonjour ${C.first} 👋`;
-$('#intro').textContent = t(`Ton mois de contenu est prêt. Tout est ici : quoi publier, quand, et comment.`, `Votre mois de contenu est prêt. Tout est ici : quoi publier, quand, et comment.`);
+$('#intro').textContent = C.intro || t(`Ton mois de contenu est prêt. Tout est ici : quoi publier, quand, et comment.`, `Votre mois de contenu est prêt. Tout est ici : quoi publier, quand, et comment.`);
 $('#fname').textContent = C.name;
 $('#packTitle').textContent = t('Ton pack', 'Votre pack');
 function progress() { const n = DATA.items.filter(i => done[i.id]).length; $('#count').textContent = `${n} / ${DATA.items.length} publiés`; $('#barfill').style.width = (100 * n / DATA.items.length) + '%'; }
