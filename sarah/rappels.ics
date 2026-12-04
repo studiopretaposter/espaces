@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pret a Poster//Espace//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Prêt à Poster · S'Beauty
+BEGIN:VEVENT
+UID:sarah-s01@pretaposter
+DTSTAMP:20261204T130136Z
+DTSTART:20261206T180000
+DURATION:PT15M
+SUMMARY:📲 À publier : Reel · Le Reel « Merci 2026 »
+DESCRIPTION:Ouvre ton espace : https://studiopretaposter.github.io/espaces/sarah/#pubs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:À publier : Le Reel « Merci 2026 »
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sarah-s02@pretaposter
+DTSTAMP:20261204T130136Z
+DTSTART:20261206T200000
+DURATION:PT15M
+SUMMARY:📲 À publier : Story · La story teaser
+DESCRIPTION:Ouvre ton espace : https://studiopretaposter.github.io/espaces/sarah/#pubs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:À publier : La story teaser
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sarah-s03@pretaposter
+DTSTAMP:20261204T130136Z
+DTSTART:20261207T120000
+DURATION:PT15M
+SUMMARY:📲 À publier : Carrousel · La publication du concours
+DESCRIPTION:Ouvre ton espace : https://studiopretaposter.github.io/espaces/sarah/#pubs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:À publier : La publication du concours
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sarah-s04@pretaposter
+DTSTAMP:20261204T130136Z
+DTSTART:20261207T121500
+DURATION:PT15M
+SUMMARY:📲 À publier : Story · La story d'annonce
+DESCRIPTION:Ouvre ton espace : https://studiopretaposter.github.io/espaces/sarah/#pubs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:À publier : La story d'annonce
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sarah-s05@pretaposter
+DTSTAMP:20261204T130136Z
+DTSTART:20261221T180000
+DURATION:PT15M
+SUMMARY:📲 À publier : Story · La relance « Plus que 48 h »
+DESCRIPTION:Ouvre ton espace : https://studiopretaposter.github.io/espaces/sarah/#pubs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:À publier : La relance « Plus que 48 h »
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sarah-s06@pretaposter
+DTSTAMP:20261204T130136Z
+DTSTART:20261223T090000
+DURATION:PT15M
+SUMMARY:📲 À publier : Story · Le dernier jour
+DESCRIPTION:Ouvre ton espace : https://studiopretaposter.github.io/espaces/sarah/#pubs
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:À publier : Le dernier jour
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

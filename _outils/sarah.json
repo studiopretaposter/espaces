@@ -4,7 +4,8 @@
   "name": "S'Beauty",
   "first": "Sarah",
   "tone": "tu",
-  "intro": "Ta campagne de Noël est prête. Tout est ici : quoi publier, quand, et comment."
+  "intro": "Ta campagne de Noël est prête. Tout est ici : quoi publier, quand, et comment.",
+  "url": "https://studiopretaposter.github.io/espaces/sarah/"
  },
  "pack": {
   "name": "Campagne de Noël · Concours Instagram",
@@ -130,7 +131,8 @@
    "media": [
     "/home/claude/kit/story-gagnante.png"
    ],
-   "tip": "Pose un sticker « Mention » avec le pseudo de la gagnante sur la ligne « Bravo », et préviens-la aussi en message privé."
+   "tip": "Pose un sticker « Mention » avec le pseudo de la gagnante sur la ligne « Bravo », et préviens-la aussi en message privé.",
+   "remind": false
   }
  ]
 }

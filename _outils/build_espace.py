@@ -51,8 +51,26 @@ prof = dict(spec.get('profile', {}))
 if prof.get('photo'): prof['photo'] = add(prof['photo'])
 prof['covers'] = [{'label': c['label'], 'file': add(c['file'])} for c in prof.get('covers', [])]
 
+# rappels agenda (.ics) : une alerte 30 min avant chaque publication datée avec une heure
+import re
+ev = []
+for it in items:
+    if it.get('remind') is False: continue
+    m = re.search(r'(\d{1,2})h(\d{2})?', it.get('label', ''))
+    if not m: continue
+    d = it['date'].replace('-', ''); hh = int(m.group(1)); mm = int(m.group(2) or 0)
+    tu = spec['client'].get('tone', 'tu') == 'tu'
+    url = spec['client'].get('url', '')
+    desc = (('Ouvre ton espace : ' if tu else 'Ouvrez votre espace : ') + url + '#pubs') if url else ''
+    clean = lambda x: x.replace('\\', '\\\\').replace(',', '\\,').replace(';', '\\;').replace('\n', '\\n')
+    ev.append('\r\n'.join(['BEGIN:VEVENT', f"UID:{spec['client']['slug']}-{it['id']}@pretaposter", f'DTSTAMP:{dt.datetime.utcnow():%Y%m%dT%H%M%SZ}',
+        f'DTSTART:{d}T{hh:02d}{mm:02d}00', 'DURATION:PT15M', 'SUMMARY:' + clean(f"📲 À publier : {it['type']} · {it['title']}"),
+        'DESCRIPTION:' + clean(desc), 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + clean(f"À publier : {it['title']}"), 'TRIGGER:-PT30M', 'END:VALARM', 'END:VEVENT']))
+if ev:
+    open(os.path.join(ROOT, 'rappels.ics'), 'w', newline='').write('\r\n'.join(['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Pret a Poster//Espace//FR', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Prêt à Poster · ' + spec['client']['name']] + ev + ['END:VCALENDAR']) + '\r\n')
+
 data = {k: spec[k] for k in ('client', 'pack', 'contact', 'texts', 'extras', 'kit') if k in spec}
-data.update({'items': items, 'weeks': wl, 'profile': prof})
+data.update({'items': items, 'weeks': wl, 'profile': prof, 'ics': 'rappels.ics' if ev else ''})
 tpl = open(os.path.join(HERE, 'template.html')).read()
 out = tpl.replace('/*DATA*/', 'const DATA = ' + json.dumps(data, ensure_ascii=False) + ';').replace('{{TITLE}}', html.escape(spec['client']['name']))
 open(os.path.join(ROOT, 'index.html'), 'w').write(out)
