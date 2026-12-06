@@ -762,17 +762,17 @@
    "tip": "Une séquence de stories, à publier dans l'ordre. « Image prête » : le bouton l'envoie pour toi. Le reste, tu le filmes en quelques secondes."
   },
   {
-   "id": "p08",
+   "id": "p13r",
    "date": "2026-12-06",
    "label": "Dimanche 6 déc.",
    "type": "Reel",
-   "title": "Votre première séance",
+   "title": "Beignets 3 ingrédients (goûter de Noël)",
    "media": [
-    "/home/claude/ingrid/light/p08.mp4"
+    "/home/claude/livraison/Ingrid_Reel_Beignets_6dec.mp4"
    ],
-   "caption": "Vous hésitez à franchir le pas ? Voici comment ça se passe, étape par étape 🌿\nPas de jugement, pas de pression : on prend le temps.\nÉcrivez INFO en message privé pour en parler.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
-   "cover": "/home/claude/ingrid/light/p08.jpg"
+   "cover": "/home/claude/livraison/posters/Ingrid_Reel_Beignets_6dec.jpg",
+   "caption": "Des beignets extra simples, avec juste 3 ingrédients 🎄\nYaourt grec, farine (sans gluten pour moi) et bicarbonate : on mélange, on dépose des petites cuillerées dans l'huile chaude, un peu de sucre… et c'est prêt !\nAujourd'hui on décore le sapin, alors on s'autorise un petit goûter festif ✨\n\nEnregistrez la recette pour vos goûters de fêtes 📌\n\n#recettefacile #goûter #beignets #noël #faitmaison",
+   "tip": "À publier en reel aujourd'hui, avec une musique de Noël douce."
   },
   {
    "id": "p08b",
@@ -839,6 +839,19 @@
    "cover": "/home/claude/ingrid/v3/offre_noel/story.jpg",
    "caption": "Ajoute le sticker « Lien » vers ton WhatsApp ou le sticker « Questions » si tu veux.",
    "tip": "À republier chaque jeudi jusqu'à tes vacances (3, 10 et 17 décembre)."
+  },
+  {
+   "id": "p08",
+   "date": "2026-12-09",
+   "label": "Mercredi 9 déc.",
+   "type": "Reel",
+   "title": "Votre première séance",
+   "media": [
+    "/home/claude/ingrid/light/p08.mp4"
+   ],
+   "caption": "Vous hésitez à franchir le pas ? Voici comment ça se passe, étape par étape 🌿\nPas de jugement, pas de pression : on prend le temps.\nÉcrivez INFO en message privé pour en parler.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
+   "tip": "🎵 Ajoute une musique au moment de publier. Partage aussi le reel en story.",
+   "cover": "/home/claude/ingrid/light/p08.jpg"
   },
   {
    "id": "p08c",
