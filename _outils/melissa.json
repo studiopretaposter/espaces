@@ -412,6 +412,22 @@
    "tip": "🎵 Ajoute une musique depuis Instagram au moment de publier (volume bas). Partage le reel en story 1 h après."
   },
   {
+   "id": "m25",
+   "date": "2026-12-10",
+   "label": "Jeudi 10 déc. · 12h",
+   "type": "Carrousel",
+   "title": "Ce que le préfiltre a retenu",
+   "media": [
+    "/home/claude/livraison/2026-12-10_CARROUSEL_Prefiltre/1.jpg",
+    "/home/claude/livraison/2026-12-10_CARROUSEL_Prefiltre/2.jpg",
+    "/home/claude/livraison/2026-12-10_CARROUSEL_Prefiltre/3.jpg",
+    "/home/claude/livraison/2026-12-10_CARROUSEL_Prefiltre/4.jpg"
+   ],
+   "cover": "/home/claude/livraison/2026-12-10_CARROUSEL_Prefiltre/1.jpg",
+   "caption": "Voilà ce que le préfiltre a retenu… avant que l'eau n'arrive au robinet 😳\nInstallé à l'arrivée d'eau, il arrête le sable, la rouille et les particules pour protéger vos canalisations et vos appareils. Et quand la cartouche est encrassée comme ça, on la change !\n\nVous vous demandez ce que contient votre eau ? Je viens la tester chez vous, gratuitement.\n📩 Envoyez EAU en message ou appelez-moi au 06 27 60 52 92\n\n#Troyes #Aube #Culligan #qualitedeleau #adoucisseur",
+   "tip": "À publier en carrousel : les 4 images dans l'ordre, avec ce texte."
+  },
+  {
    "id": "m20",
    "date": "2026-12-11",
    "label": "Vendredi 11 déc. · 18h30",
