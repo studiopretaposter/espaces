@@ -29,6 +29,14 @@ if os.path.exists(_idx) and os.path.exists(MED):
             if c and not os.path.exists(c) and o.get('poster'):
                 f = os.path.join(ROOT, o['poster']); dst = os.path.join(_keep, os.path.basename(f))
                 if os.path.exists(f): shutil.copy(f, dst); FALLBACK[c] = dst
+        op, sp = _old.get('profile', {}), spec.get('profile', {})
+        for k, c in enumerate(sp.get('covers', [])):
+            if not os.path.exists(c['file']) and k < len(op.get('covers', [])):
+                f = os.path.join(ROOT, op['covers'][k]['file']); dst = os.path.join(_keep, os.path.basename(f))
+                if os.path.exists(f): shutil.copy(f, dst); FALLBACK[c['file']] = dst
+        if sp.get('photo') and not os.path.exists(sp['photo']) and op.get('photo'):
+            f = os.path.join(ROOT, op['photo']); dst = os.path.join(_keep, os.path.basename(f))
+            if os.path.exists(f): shutil.copy(f, dst); FALLBACK[sp['photo']] = dst
 if os.path.exists(MED): shutil.rmtree(MED)
 os.makedirs(MED)
 
