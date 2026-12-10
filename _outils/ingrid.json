@@ -898,14 +898,27 @@
    "date": "2026-12-11",
    "label": "Vendredi 11 déc.",
    "type": "Carrousel",
-   "title": "Carte cadeau",
+   "title": "Offre de Noël : −10 % sur les bons cadeaux",
    "media": [
-    "/home/claude/ingrid/v2/carrousels/CADEAU-1.jpg",
-    "/home/claude/ingrid/v2/carrousels/CADEAU-2.jpg",
-    "/home/claude/ingrid/v2/carrousels/CADEAU-3.jpg"
+    "/home/claude/ingrid/bons/1.jpg",
+    "/home/claude/ingrid/bons/2.jpg"
    ],
-   "caption": "Une idée cadeau qui fait vraiment du bien ? 🎁\nOffrez une carte cadeau : massage relaxation, soin énergétique, luxopuncture… La personne choisit le soin qui lui fait du bien.\nÉcrivez-moi INFO pour la commander.\n\n#energeticienne #luxopuncture #eft #magnetisme #bienetre #troyes #aube #saintparresauxtertres #accompagnementminceur",
-   "tip": "🎵 Ajoute une musique au moment de publier. Sélectionne les images dans l'ordre."
+   "caption": "🎁 Pour clôturer l'année en beauté : −10 % sur tous les bons cadeaux !\nDu vendredi 11 au samedi 19 décembre, offrez un vrai moment pour soi : massage, séance d'EFT, magnétisme ou séance minceur.\nLe bon cadeau peut vous être envoyé, ou vous pouvez venir le chercher au cabinet avant la fermeture pour les fêtes ✨\nRéservez le vôtre en message 💌\n\n#boncadeau #ideecadeau #massage #eft #noel",
+   "tip": "À publier en carrousel : les 2 images dans l'ordre, avec ce texte. Le même jour, publie la story de l'offre.",
+   "cover": "/home/claude/ingrid/bons/1.jpg"
+  },
+  {
+   "id": "s11b",
+   "date": "2026-12-11",
+   "label": "Vendredi 11 déc.",
+   "type": "Story",
+   "title": "Story : offre bons cadeaux",
+   "media": [
+    "/home/claude/ingrid/bons/story.jpg"
+   ],
+   "cover": "/home/claude/ingrid/bons/story.jpg",
+   "caption": "",
+   "tip": "À publier en story le même jour que le post, telle quelle."
   },
   {
    "id": "p10",

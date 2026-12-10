@@ -8,11 +8,33 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 spec = json.load(open(sys.argv[1]))
 ROOT = os.path.join(HERE, 'site', spec['client']['slug'])
 MED = os.path.join(ROOT, 'media')
+# Secours : si un fichier source a disparu, on reprend le média déjà publié pour le même post
+FALLBACK = {}
+_idx = os.path.join(ROOT, 'index.html')
+if os.path.exists(_idx) and os.path.exists(MED):
+    _t = open(_idx, encoding='utf-8').read()
+    _a = _t.find('const DATA = ')
+    if _a >= 0:
+        _old = json.JSONDecoder().raw_decode(_t[_a + 13:])[0]
+        _byid = {o['id']: o for o in _old.get('items', [])}
+        _keep = os.path.join('/tmp', 'old_media_' + spec['client']['slug']); shutil.rmtree(_keep, ignore_errors=True); os.makedirs(_keep)
+        for it in spec['items']:
+            o = _byid.get(it['id'])
+            if not o: continue
+            for k, src in enumerate(it['media']):
+                if not os.path.exists(src) and k < len(o.get('media', [])):
+                    f = os.path.join(ROOT, o['media'][k]['file']); dst = os.path.join(_keep, os.path.basename(f))
+                    if os.path.exists(f): shutil.copy(f, dst); FALLBACK[src] = dst
+            c = it.get('cover')
+            if c and not os.path.exists(c) and o.get('poster'):
+                f = os.path.join(ROOT, o['poster']); dst = os.path.join(_keep, os.path.basename(f))
+                if os.path.exists(f): shutil.copy(f, dst); FALLBACK[c] = dst
 if os.path.exists(MED): shutil.rmtree(MED)
 os.makedirs(MED)
 
 
 def add(src, thumb_w=None):
+    src = src if os.path.exists(src) else FALLBACK.get(src, src)
     ext = os.path.splitext(src)[1].lower()
     h = hashlib.md5(open(src, 'rb').read()).hexdigest()[:10]
     if ext in ('.jpg', '.jpeg', '.png'):
