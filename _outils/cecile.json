@@ -74,7 +74,7 @@
     "file": "/home/claude/cecile/out2/Couvertures_a_la_une/4_Bijoux.jpg"
    }
   ],
-  "pinned": "Le carrousel « Où me trouver cet hiver » (18 nov.) : épingle-le en haut de ton profil jusqu'au 13 décembre. Sur la publication › ⋯ › Épingler."
+  "pinned": "Le carrousel « Où me trouver cet hiver » (18 nov.) jusqu'au 13 décembre, puis le post « Petite pause » (14 déc.). Sur la publication › ⋯ › Épingler."
  },
  "items": [
   {
@@ -564,6 +564,19 @@
    ],
    "caption": "",
    "tip": "Chaque jour de marché, avec le sticker « lieu »."
+  },
+  {
+   "id": "p29",
+   "date": "2026-12-14",
+   "label": "Lundi 14 déc.",
+   "type": "Carrousel",
+   "title": "Petite pause jusqu'à l'année prochaine",
+   "media": [
+    "/home/claude/cecile_pause/1.jpg",
+    "/home/claude/cecile_pause/2.jpg"
+   ],
+   "caption": "Petite pause jusqu'à l'année prochaine 🎄\n\nMerci à vous d'être venus me voir sur les marchés de Noël et au Studio 42, et merci pour tous vos messages. Cette saison a été vraiment belle grâce à vous.\n\nJe fais une petite pause pour les fêtes. On se retrouve l'année prochaine !\n\nBelles fêtes à tous ❤️\n\n#customchic #customisation #vesteunique #faitmain #alsace",
+   "tip": "Publie-le après le marché de Kembs. Épingle-le ensuite en haut de ton profil à la place de « Où me trouver cet hiver » : sur la publication › ⋯ › Épingler."
   }
  ]
 }
