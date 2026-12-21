@@ -150,42 +150,52 @@
   },
   {
    "title": "Mon suivi de la semaine",
-   "intro": "Chaque vendredi, envoie ce petit message à Clémence. Une minute, c'est tout.",
+   "intro": "Chaque vendredi, envoie ce petit message à Clémence. Une minute, c'est tout. Le plus important : savoir quelle publication et quel canal t'ont amené des contacts, pas ceux qui ont fait le plus de vues.",
    "rows": [
     {
      "label": "Le message à envoyer",
-     "text": "Semaine du [date] : [x] personnes m'ont écrit · dont [x] dans l'Aube · [x] rendez-vous pris · [x] rendez-vous faits · elles venaient de : [Instagram / Facebook / groupe / bouche-à-oreille]. Questions entendues : […]",
+     "text": "Semaine du [date] : [x] personnes m'ont écrit · dont [x] dans l'Aube · [x] rendez-vous pris · [x] rendez-vous faits. Pour chaque personne : par où elle t'a écrit (Instagram, Facebook, groupe, bouche-à-oreille) et quelle publication elle a vue, si tu le sais. Questions entendues : […]",
      "copy": true
     }
    ]
   },
   {
    "title": "Groupes Facebook de l’Aube",
-   "intro": "Vérifiés le 21 décembre. Rejoins-les avec ton compte et relis les règles avant de publier.",
+   "intro": "Vérifiés le 21 décembre. On commence doucement : un seul groupe au départ, puis on ajoute les autres seulement avec l'accord de leurs admins. Rejoins-les avec ton compte et relis les règles avant de publier.",
    "rows": [
     {
-     "label": "✅ troyes et alentours",
-     "text": "3 300 membres, environ 700 publications par mois. Pas de règle contre les pros : des artisans y proposent déjà leurs services. Ton groupe principal. https://www.facebook.com/groups/767947696612446",
+     "label": "1. troyes et alentours · dès le 29 décembre",
+     "text": "3 300 membres, environ 700 publications par mois. Pas de règle contre les pros : des artisans y proposent déjà leurs services. https://www.facebook.com/groups/767947696612446",
      "copy": false
     },
     {
-     "label": "⚠️ Troyes, Aube, Hier et Aujourd'hui",
-     "text": "16 500 membres, un public plutôt âgé : ta cible. Groupe d'histoire et d'actualité locale : demande d'abord à l'admin (Chantal) si un post sur l'eau de l'Aube est accepté. https://www.facebook.com/groups/130805297444776",
+     "label": "2. Troyes, Aube, Hier et Aujourd'hui · après accord",
+     "text": "16 500 membres, public plutôt âgé : ta cible. Groupe d'histoire et d'actualité locale. Admin : Chantal. https://www.facebook.com/groups/130805297444776",
      "copy": false
     },
     {
-     "label": "⚠️ Immobilier Aube (10)",
-     "text": "3 800 membres qui achètent ou vendent une maison. Réservé aux annonces : demande d'abord à un admin. https://www.facebook.com/groups/221161001777923",
+     "label": "3. Immobilier Aube (10) · après accord",
+     "text": "3 800 membres qui achètent ou vendent une maison. Réservé aux annonces. https://www.facebook.com/groups/221161001777923",
      "copy": false
     },
     {
-     "label": "⚠️ Troyes City Plage Papotage",
-     "text": "7 200 membres. La pub y est interdite, mais l'admin (Laure « Mili-Rose ») propose de relayer les pros : contacte-la. https://www.facebook.com/groups/troyescityplagepapotagebytousunis",
+     "label": "4. Troyes City Plage Papotage · relais par l'admin",
+     "text": "7 200 membres. La pub y est interdite, mais l'admin (Laure « Mili-Rose ») propose de relayer les pros sur son réseau. https://www.facebook.com/groups/troyescityplagepapotagebytousunis",
      "copy": false
+    },
+    {
+     "label": "Message à l'admin (groupes 2 et 3)",
+     "text": "Bonjour, je suis Mélissa, conseillère Culligan dans l'Aube. J'aime beaucoup votre groupe et je ne veux surtout pas faire de pub sauvage. Est-ce que je pourrais, de temps en temps, partager un conseil sur l'eau de l'Aube (le calcaire, la dureté selon les communes) et mentionner que je propose des bilans gratuits à domicile ? Si ce n'est pas possible, aucun souci, merci d'avance pour votre réponse !",
+     "copy": true
+    },
+    {
+     "label": "Message à Laure (groupe 4)",
+     "text": "Bonjour Laure, je suis Mélissa, conseillère Culligan dans l'Aube. J'ai lu dans la charte du groupe que vous pouviez relayer les professionnels. Est-ce que ce serait possible pour moi ? Je propose des bilans gratuits de l'eau à domicile pour les habitants de l'agglomération. Dites-moi comment ça se passe. Merci beaucoup !",
+     "copy": true
     },
     {
      "label": "❌ À éviter",
-     "text": "Les Occases de l'Aube (pub interdite), les groupes de vente, d'emploi et de sorties.",
+     "text": "Les Occases de l'Aube (pub interdite), les groupes de vente, d'emploi et de sorties. Jamais plus d'une publication par semaine et par groupe.",
      "copy": false
     }
    ]
@@ -593,23 +603,23 @@
    "id": "n02",
    "date": "2026-12-23",
    "type": "Reel",
-   "title": "Combien coûtent vos packs ? (économies)",
-   "caption": "3 packs d'eau par semaine, à environ 4 € le pack… ça fait plus de 600 € par an 💸\n(156 packs × 4 €. Et chez vous, combien ça représente ?)\n\nAvant de parler d'équipement, je commence toujours par faire le calcul avec vous : vos habitudes, votre eau, votre budget.\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "title": "Vos packs d'eau, combien par an ? (nouveau montage)",
+   "caption": "Pendant les fêtes, on en porte encore plus, des packs d'eau 😅\nPour une famille de 4 qui boit de l'eau en bouteille : environ 243 packs par an, soit près de 660 € (à 2,70 € le pack en moyenne).\nEt chez vous, combien ça représente ?\n\nBonnes fêtes à tous 🎄\n\n💬 Une question sur votre eau ou un projet d'installation ? Écrivez-moi en message, je vous réponds personnellement.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
    "media": [
-    "/home/claude/espaces/melissa/media/88bbc76507.mp4"
+    "/home/claude/melissa_v2/packs_v2.mp4"
    ],
-   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Même vidéo que le 9 déc., nouvelle légende."
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouveau montage : nouvelle accroche au début. Pas de publication les 24, 25 et 31 décembre."
   },
   {
    "id": "n03",
    "date": "2026-12-28",
    "type": "Reel",
    "title": "Angélique, 1 mois après (témoignage)",
-   "caption": "Elle dépensait environ 60 € de packs d'eau par mois 💧\nAngélique raconte son premier mois avec son osmoseur : plus rien à porter, plus rien à stocker, et tout est caché sous l'évier.\nSon conseil si vous hésitez ? « Ne plus hésiter. »\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "caption": "Plus aucun pack d'eau à porter 💧\nAngélique en avait pour environ 60 € par mois.\nAngélique raconte son premier mois avec son osmoseur : plus rien à porter, plus rien à stocker, et tout est caché sous l'évier.\nSon conseil si vous hésitez ? « Ne plus hésiter. »\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
    "media": [
-    "/home/claude/espaces/melissa/media/25973ea694.mp4"
+    "/home/claude/melissa_v2/angelique_v2.mp4"
    ],
-   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Même vidéo que le 8 déc., nouvelle légende."
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouveau montage : nouvelle accroche au début."
   },
   {
    "id": "n04",
@@ -658,7 +668,7 @@
    "media": [
     "/home/claude/espaces/melissa/media/7e5673f5db.mp4"
    ],
-   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Même vidéo que le 3 déc., nouvelle légende."
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Je te prépare un nouveau montage avec une nouvelle accroche d'ici là."
   },
   {
    "id": "n09",
@@ -687,7 +697,7 @@
    "media": [
     "/home/claude/espaces/melissa/media/9dbc5a3d77.mp4"
    ],
-   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Même vidéo que l'épisode 2, nouvelle légende."
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Je te prépare un extrait court de l'interview d'Émilie, avec une nouvelle accroche."
   },
   {
    "id": "n12",
@@ -717,6 +727,15 @@
    "tip": "Chaque jeudi."
   },
   {
+   "id": "n15b",
+   "date": "2027-01-15",
+   "type": "Bilan",
+   "title": "Point de contrôle : 2 semaines de diffusion",
+   "caption": "",
+   "media": [],
+   "tip": "On regarde ensemble : combien de personnes t'ont écrit, pour quel contenu et par quel canal (Instagram, Facebook, groupe, bouche-à-oreille). On adapte les semaines suivantes à partir de ça, pas des vues."
+  },
+  {
    "id": "n15",
    "date": "2027-01-15",
    "type": "Reel",
@@ -734,7 +753,7 @@
    "media": [
     "/home/claude/espaces/melissa/media/aa4ffe4dbc.mp4"
    ],
-   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouvelle légende sur une vidéo déjà publiée."
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouveau montage ou extrait de la vidéo d'origine, avec une nouvelle accroche : je te le prépare la semaine d'avant."
   },
   {
    "id": "n17",
@@ -766,11 +785,11 @@
   {
    "id": "n20",
    "date": "2027-01-22",
-   "type": "Reel",
-   "title": "À PRODUIRE · Problème du quotidien : la paroi de douche",
-   "caption": "Vous nettoyez votre paroi de douche et deux jours après, elle ressemble déjà à ça ?\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "type": "Créneau libre",
+   "title": "Créneau flexible · idée de départ : Problème du quotidien : la paroi de douche",
+   "caption": "Ce créneau reste libre jusqu'à la semaine d'avant. On y met ce qui sera le plus utile : une vraie intervention de la semaine, la réponse à une question d'un prospect, ou une variante du contenu qui a amené le plus de contacts.\nIdée de départ : Vous nettoyez votre paroi de douche et deux jours après, elle ressemble déjà à ça ?",
    "media": [],
-   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+   "tip": "Envoie-moi tes vidéos ou les questions reçues avant le mardi : je prépare le contenu."
   },
   {
    "id": "n21",
@@ -781,7 +800,7 @@
    "media": [
     "/home/claude/espaces/melissa/media/fe3f7bd39c.mp4"
    ],
-   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouvelle légende sur une vidéo déjà publiée."
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouveau montage ou extrait de la vidéo d'origine, avec une nouvelle accroche : je te le prépare la semaine d'avant."
   },
   {
    "id": "n22",
@@ -813,11 +832,11 @@
   {
    "id": "n25",
    "date": "2027-01-29",
-   "type": "Reel",
-   "title": "À PRODUIRE · Sur le terrain : une installation terminée",
-   "caption": "Voilà à quoi ressemble une installation terminée chez un client de l'Aube 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "type": "Créneau libre",
+   "title": "Créneau flexible · idée de départ : Sur le terrain : une installation terminée",
+   "caption": "Ce créneau reste libre jusqu'à la semaine d'avant. On y met ce qui sera le plus utile : une vraie intervention de la semaine, la réponse à une question d'un prospect, ou une variante du contenu qui a amené le plus de contacts.\nIdée de départ : Voilà à quoi ressemble une installation terminée chez un client de l'Aube 💧",
    "media": [],
-   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+   "tip": "Envoie-moi tes vidéos ou les questions reçues avant le mardi : je prépare le contenu."
   },
   {
    "id": "n26",
@@ -828,7 +847,7 @@
    "media": [
     "/home/claude/espaces/melissa/media/8b240d3084.mp4"
    ],
-   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouvelle légende sur une vidéo déjà publiée."
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouveau montage ou extrait de la vidéo d'origine, avec une nouvelle accroche : je te le prépare la semaine d'avant."
   },
   {
    "id": "n27",
@@ -860,11 +879,11 @@
   {
    "id": "n30",
    "date": "2027-02-05",
-   "type": "Reel",
-   "title": "À PRODUIRE · Témoignage d'un client de l'Aube",
-   "caption": "[Prénom], équipé(e) depuis [durée], raconte 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "type": "Créneau libre",
+   "title": "Créneau flexible · idée de départ : Témoignage d'un client de l'Aube",
+   "caption": "Ce créneau reste libre jusqu'à la semaine d'avant. On y met ce qui sera le plus utile : une vraie intervention de la semaine, la réponse à une question d'un prospect, ou une variante du contenu qui a amené le plus de contacts.\nIdée de départ : [Prénom], équipé(e) depuis [durée], raconte 💧",
    "media": [],
-   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+   "tip": "Envoie-moi tes vidéos ou les questions reçues avant le mardi : je prépare le contenu."
   },
   {
    "id": "n31",
@@ -873,7 +892,7 @@
    "title": "Ce que le préfiltre a retenu",
    "caption": "Voilà ce qu'un préfiltre a retenu en quelques mois chez un client 😮\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
    "media": [],
-   "tip": "Republication du carrousel du 10 décembre (ses 4 images, dans ton espace)."
+   "tip": "Nouvelle version du carrousel du 10 décembre, avec une nouvelle couverture : je te la prépare la semaine d'avant."
   },
   {
    "id": "n32",
@@ -905,11 +924,11 @@
   {
    "id": "n35",
    "date": "2027-02-12",
-   "type": "Reel",
-   "title": "À PRODUIRE · Problème du quotidien : la bouilloire",
-   "caption": "Votre bouilloire ressemble à ça après quelques utilisations ?\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "type": "Créneau libre",
+   "title": "Créneau flexible · idée de départ : Problème du quotidien : la bouilloire",
+   "caption": "Ce créneau reste libre jusqu'à la semaine d'avant. On y met ce qui sera le plus utile : une vraie intervention de la semaine, la réponse à une question d'un prospect, ou une variante du contenu qui a amené le plus de contacts.\nIdée de départ : Votre bouilloire ressemble à ça après quelques utilisations ?",
    "media": [],
-   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+   "tip": "Envoie-moi tes vidéos ou les questions reçues avant le mardi : je prépare le contenu."
   },
   {
    "id": "n36",
@@ -920,7 +939,7 @@
    "media": [
     "/home/claude/espaces/melissa/media/d91b5ab227.mp4"
    ],
-   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouvelle légende sur une vidéo déjà publiée."
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouveau montage ou extrait de la vidéo d'origine, avec une nouvelle accroche : je te le prépare la semaine d'avant."
   },
   {
    "id": "n37",
@@ -952,11 +971,11 @@
   {
    "id": "n40",
    "date": "2027-02-19",
-   "type": "Reel",
-   "title": "À PRODUIRE · Comment se passe un bilan (rappel)",
-   "caption": "Vous hésitez à faire tester votre eau ? Voilà comment ça se passe 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "type": "Créneau libre",
+   "title": "Créneau flexible · idée de départ : Comment se passe un bilan (rappel)",
+   "caption": "Ce créneau reste libre jusqu'à la semaine d'avant. On y met ce qui sera le plus utile : une vraie intervention de la semaine, la réponse à une question d'un prospect, ou une variante du contenu qui a amené le plus de contacts.\nIdée de départ : Vous hésitez à faire tester votre eau ? Voilà comment ça se passe 💧",
    "media": [],
-   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+   "tip": "Envoie-moi tes vidéos ou les questions reçues avant le mardi : je prépare le contenu."
   }
  ]
 }
