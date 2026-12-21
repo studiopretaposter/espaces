@@ -51,7 +51,7 @@
   "text": "Un fichier qui ne s’ouvre pas, une étape pas claire, une retouche ? Écris-moi, je te réponds sous 24 h ouvrées, du lundi au vendredi."
  },
  "profile": {
-  "bio": "💧 J’aide les foyers de l’Aube à dire stop au calcaire et aux packs d’eau\n🏡 +100 foyers équipés\n📩 Écrivez « EAU » en message pour votre démo à domicile",
+  "bio": "Adoucisseur & eau de boisson 💧\n+100 foyers équipés dans l'Aube\n📍 Troyes et toute l'Aube\n🏠 Bilan eau offert chez vous, sans engagement\n💬 Écrivez-moi en message",
   "photo": "/home/claude/livraison/PROFIL/Photo-profil.jpg",
   "covers": [
    {
@@ -83,22 +83,110 @@
  "extras": [
   {
    "title": "Mes réponses types",
-   "intro": "À copier quand on t’écrit « EAU » en message privé.",
+   "intro": "À copier quand on t'écrit en message. Réponds vite, avec ton naturel.",
    "rows": [
     {
-     "label": "On t’écrit « EAU »",
-     "text": "Bonjour [prénom] ! Merci pour votre message 😊 Je me déplace chez vous pour tester votre eau et on regarde ensemble la solution la plus adaptée. Vous habitez dans quelle commune ? Et quand seriez-vous disponible ?",
+     "label": "Premier message",
+     "text": "Bonjour, merci pour votre message ! Vous habitez dans quelle commune ? Vous avez plutôt des soucis de calcaire dans la maison, ou c'est l'eau que vous buvez qui vous intéresse ?",
+     "copy": true
+    },
+    {
+     "label": "Proposer le bilan",
+     "text": "Je peux venir mesurer la dureté de votre eau chez vous et faire le point sur ce qui est adapté à votre logement. Le bilan est gratuit et sans engagement. Vous seriez plutôt disponible en semaine ou le samedi ?",
+     "copy": true
+    },
+    {
+     "label": "La personne hésite",
+     "text": "Aucun souci, je comprends ! Le bilan sert avant tout à mieux comprendre votre eau et à voir s'il existe une solution adaptée. Vous n'avez aucune obligation d'achat. Si vous avez des questions avant, n'hésitez pas.",
      "copy": true
     },
     {
      "label": "On te demande un prix",
-     "text": "Bonne question ! Le prix dépend de votre eau et de votre installation, c’est justement ce qu’on regarde pendant la démo. Je peux passer chez vous cette semaine ou la suivante, qu’est-ce qui vous arrange ?",
+     "text": "Ça dépend de votre eau et de votre logement, mais pour vous donner une idée : [fourchette que tu peux communiquer]. Le bilan gratuit permet justement de vous donner un chiffre précis.",
      "copy": true
     },
     {
-     "label": "Après un vote au sondage",
-     "text": "Coucou [prénom] ! J’ai vu votre réponse au sondage 😊 Si vous voulez, je peux passer tester votre eau chez vous, ça prend une petite demi-heure. Ça vous dit ?",
+     "label": "Hors de l'Aube",
+     "text": "J'interviens surtout dans l'Aube, mais je peux aussi accompagner certains projets à distance. Vous êtes de quel secteur ?",
      "copy": true
+    }
+   ]
+  },
+  {
+   "title": "Script : le bilan gratuit",
+   "intro": "Le réel du 8 janvier. Filme chaque plan au téléphone, à la verticale, 3 à 6 secondes chacun. Je fais le montage et les sous-titres.",
+   "rows": [
+    {
+     "label": "Plan 1 · Accroche",
+     "text": "Face caméra, dans ta voiture ou devant une porte : « Vous aimeriez faire tester votre eau chez vous, mais vous ne savez pas comment ça se passe ? Je vous montre. »",
+     "copy": true
+    },
+    {
+     "label": "Plan 2 · J'arrive",
+     "text": "Toi qui sors ton matériel ou ta mallette (sans montrer la maison ni le client).",
+     "copy": false
+    },
+    {
+     "label": "Plan 3 · Je mesure",
+     "text": "Gros plan sur le test de dureté au robinet : le flacon, les gouttes, la couleur qui change.",
+     "copy": false
+    },
+    {
+     "label": "Plan 4 · J'explique",
+     "text": "Face caméra : « Je vous explique le résultat, et on parle de vos habitudes : les packs d'eau, vos appareils, ce qui vous gêne. »",
+     "copy": true
+    },
+    {
+     "label": "Plan 5 · Les solutions",
+     "text": "« Si une solution a du sens pour vous, je vous la présente. Sinon, vous repartez au moins avec votre résultat. »",
+     "copy": true
+    },
+    {
+     "label": "Plan 6 · Fin",
+     "text": "Face caméra, souriante : « Ça dure environ [durée réelle], c'est gratuit et sans engagement. Vous habitez dans l'Aube ? Écrivez-moi. »",
+     "copy": true
+    }
+   ]
+  },
+  {
+   "title": "Mon suivi de la semaine",
+   "intro": "Chaque vendredi, envoie ce petit message à Clémence. Une minute, c'est tout.",
+   "rows": [
+    {
+     "label": "Le message à envoyer",
+     "text": "Semaine du [date] : [x] personnes m'ont écrit · dont [x] dans l'Aube · [x] rendez-vous pris · [x] rendez-vous faits · elles venaient de : [Instagram / Facebook / groupe / bouche-à-oreille]. Questions entendues : […]",
+     "copy": true
+    }
+   ]
+  },
+  {
+   "title": "Groupes Facebook de l’Aube",
+   "intro": "Vérifiés le 21 décembre. Rejoins-les avec ton compte et relis les règles avant de publier.",
+   "rows": [
+    {
+     "label": "✅ troyes et alentours",
+     "text": "3 300 membres, environ 700 publications par mois. Pas de règle contre les pros : des artisans y proposent déjà leurs services. Ton groupe principal. https://www.facebook.com/groups/767947696612446",
+     "copy": false
+    },
+    {
+     "label": "⚠️ Troyes, Aube, Hier et Aujourd'hui",
+     "text": "16 500 membres, un public plutôt âgé : ta cible. Groupe d'histoire et d'actualité locale : demande d'abord à l'admin (Chantal) si un post sur l'eau de l'Aube est accepté. https://www.facebook.com/groups/130805297444776",
+     "copy": false
+    },
+    {
+     "label": "⚠️ Immobilier Aube (10)",
+     "text": "3 800 membres qui achètent ou vendent une maison. Réservé aux annonces : demande d'abord à un admin. https://www.facebook.com/groups/221161001777923",
+     "copy": false
+    },
+    {
+     "label": "⚠️ Troyes City Plage Papotage",
+     "text": "7 200 membres. La pub y est interdite, mais l'admin (Laure « Mili-Rose ») propose de relayer les pros : contacte-la. https://www.facebook.com/groups/troyescityplagepapotagebytousunis",
+     "copy": false
+    },
+    {
+     "label": "❌ À éviter",
+     "text": "Les Occases de l'Aube (pub interdite), les groupes de vente, d'emploi et de sorties.",
+     "copy": false
     }
    ]
   },
@@ -113,7 +201,7 @@
     },
     {
      "label": "Calcaire dans les tuyaux",
-     "text": "Plus de 30 kg de calcaire par an passent dans les tuyaux d’un foyer moyen (268 mg/L × 120 m³ par an).",
+     "text": "Plus de 30 kg de calcaire par an PASSENT dans les tuyaux d'un foyer moyen (268 mg/L × 120 m³ par an). Attention : ce n'est pas ce qui s'y dépose. Dis toujours « passe », jamais « se dépose ».",
      "copy": true
     },
     {
@@ -491,6 +579,384 @@
    "cover": "/home/claude/livraison/posters/2026-12-20_REEL_Emilie-5-Son-conseil.jpg",
    "caption": "Zéro entretien, et son conseil si vous hésitez encore 👇\n« Faites venir Mélissa, faites les tests. Après, vous ne vous poserez plus la question. »\nDernier épisode du témoignage d’Émilie. Merci à elle 🙏\n📩 Envoyez EAU en message ou appelez-moi au 06 27 60 52 92\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
    "tip": "La musique très douce est déjà dans la vidéo : n’en ajoute pas par-dessus, sinon on n’entendra plus Émilie. Partage le reel en story 1 h après. Série en 5 épisodes : garde l’ordre."
+  },
+  {
+   "id": "n01",
+   "date": "2026-12-22",
+   "type": "Profil",
+   "title": "Nouvelle bio + 3 publications épinglées",
+   "caption": "Nom : Mélissa | Culligan Aube (10)\n\nBio :\nAdoucisseur & eau de boisson 💧\n+100 foyers équipés dans l'Aube\n📍 Troyes et toute l'Aube\n🏠 Bilan eau offert chez vous, sans engagement\n💬 Écrivez-moi en message",
+   "media": [],
+   "tip": "Instagram : Modifier le profil › Nom et Bio. Épingle (⋯ › Épingler) : « Émilie 1/5 · Le déclic » dès maintenant, puis « Qui est Mélissa ? » et le réel « Comment se passe un bilan » dès qu'ils sont publiés. Facebook : même texte dans l'intro de ta page, et bouton « Envoyer un message »."
+  },
+  {
+   "id": "n02",
+   "date": "2026-12-23",
+   "type": "Reel",
+   "title": "Combien coûtent vos packs ? (économies)",
+   "caption": "3 packs d'eau par semaine, à environ 4 € le pack… ça fait plus de 600 € par an 💸\n(156 packs × 4 €. Et chez vous, combien ça représente ?)\n\nAvant de parler d'équipement, je commence toujours par faire le calcul avec vous : vos habitudes, votre eau, votre budget.\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [
+    "/home/claude/espaces/melissa/media/88bbc76507.mp4"
+   ],
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Même vidéo que le 9 déc., nouvelle légende."
+  },
+  {
+   "id": "n03",
+   "date": "2026-12-28",
+   "type": "Reel",
+   "title": "Angélique, 1 mois après (témoignage)",
+   "caption": "Elle dépensait environ 60 € de packs d'eau par mois 💧\nAngélique raconte son premier mois avec son osmoseur : plus rien à porter, plus rien à stocker, et tout est caché sous l'évier.\nSon conseil si vous hésitez ? « Ne plus hésiter. »\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [
+    "/home/claude/espaces/melissa/media/25973ea694.mp4"
+   ],
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Même vidéo que le 8 déc., nouvelle légende."
+  },
+  {
+   "id": "n04",
+   "date": "2026-12-29",
+   "type": "Groupes Facebook",
+   "title": "Groupe « troyes et alentours » : présentation",
+   "caption": "Bonjour à tous,\n\nJe suis Mélissa, conseillère Culligan dans l'Aube.\n\nJe rencontre souvent des propriétaires qui en ont assez du calcaire : parois de douche blanches, robinetterie entartrée, bouilloire, appareils qui s'abîment… ou des packs d'eau à porter chaque semaine.\n\nJe propose un bilan gratuit de l'eau à domicile pour mesurer sa dureté et faire le point sur ce qui est possible chez vous, sans engagement.\n\nSi vous habitez dans le secteur, envoyez-moi simplement le nom de votre commune en message privé.\n\nBonne journée à tous !",
+   "media": [
+    "/home/claude/espaces/melissa/media/50598b4239.jpg"
+   ],
+   "tip": "Groupe « troyes et alentours » : rejoins-le d'abord avec ton compte (lien dans « Groupes Facebook de l'Aube » en bas de ton espace). Réponds à chaque commentaire, puis continue en message privé."
+  },
+  {
+   "id": "n05",
+   "date": "2026-12-30",
+   "type": "Carrousel",
+   "title": "FAQ : adoucisseur ou osmoseur ?",
+   "caption": "Adoucisseur ou osmoseur : on me pose la question à presque chaque rendez-vous 💧\nL'adoucisseur protège toute la maison du calcaire. L'osmoseur filtre l'eau que vous buvez, au robinet de la cuisine.\nTout dépend de votre eau et de vos habitudes.\n\n💬 Une question sur votre eau ou un projet d'installation ? Écrivez-moi en message, je vous réponds personnellement.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "Republication du carrousel du 28 novembre : reprends ses 7 images dans l'ordre (dans ton espace, au 28 nov.)."
+  },
+  {
+   "id": "n06",
+   "date": "2027-01-04",
+   "type": "Carrousel",
+   "title": "À PRODUIRE · Qui est Mélissa ?",
+   "caption": "Je suis Mélissa, votre conseillère Culligan dans l'Aube 💧\n[à compléter avec tes réponses : depuis quand tu fais ce métier, ton secteur, ce que tu aimes dans ton travail]\n\nMon rôle : venir chez vous, mesurer votre eau, comprendre vos habitudes et vous conseiller, sans pression.\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "À épingler. Je le crée dès que tu m'envoies 2 ou 3 photos de toi, depuis quand tu fais ce métier, les communes où tu interviens et une phrase sur ce que tu aimes dans ton métier."
+  },
+  {
+   "id": "n07",
+   "date": "2027-01-05",
+   "type": "Groupes Facebook",
+   "title": "Groupe : le calcaire au quotidien",
+   "caption": "Bonjour,\n\nEst-ce que certains d'entre vous ont aussi des problèmes de calcaire importants chez eux ? Parois de douche toujours blanches, bouilloire entartrée, robinetterie difficile à nettoyer…\n\nJe suis conseillère Culligan dans l'Aube et j'accompagne les foyers qui cherchent une solution adaptée.\n\nSi vous voulez connaître la dureté de votre eau, je propose des bilans gratuits à domicile, sans engagement. N'hésitez pas à m'écrire si vous avez des questions.",
+   "media": [],
+   "tip": "Dans un groupe où c'est autorisé. Pas plus d'une publication par semaine et par groupe."
+  },
+  {
+   "id": "n08",
+   "date": "2027-01-06",
+   "type": "Reel",
+   "title": "Le calcaire qui bouchait le robinet",
+   "caption": "Voilà ce que le calcaire peut faire à un robinet en quelques années 😮\nVous aussi, vous passez votre temps à enlever les traces blanches ?\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [
+    "/home/claude/espaces/melissa/media/7e5673f5db.mp4"
+   ],
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Même vidéo que le 3 déc., nouvelle légende."
+  },
+  {
+   "id": "n09",
+   "date": "2027-01-07",
+   "type": "Stories",
+   "title": "Mes disponibilités de la semaine",
+   "caption": "Story texte sur une photo de toi ou de ta voiture :\n« Cette semaine, je suis sur le secteur de [communes réelles]. Il me reste [nombre réel] créneaux pour un bilan eau gratuit à domicile. Écrivez-moi ! »",
+   "media": [],
+   "tip": "Uniquement avec tes vrais secteurs et créneaux. Ajoute le sticker « Message ». Chaque jeudi."
+  },
+  {
+   "id": "n10",
+   "date": "2027-01-08",
+   "type": "Reel",
+   "title": "À PRODUIRE · Comment se passe un bilan eau gratuit ?",
+   "caption": "Vous aimeriez faire tester votre eau chez vous, mais vous ne savez pas comment ça se passe ? 💧\n\nJ'arrive avec mon matériel, je mesure la dureté de votre eau, je vous explique les résultats, on parle de vos habitudes… et je vous présente une solution seulement si elle a du sens pour vous.\nDurée : environ [durée réelle]. Gratuit et sans engagement.\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "À épingler. Script dans « Script : le bilan gratuit » en bas de ton espace : à filmer avant le 6 janvier, je fais le montage."
+  },
+  {
+   "id": "n11",
+   "date": "2027-01-11",
+   "type": "Reel",
+   "title": "Émilie : ce qu'elle a remarqué en premier",
+   "caption": "Ce qu'Émilie a remarqué en premier après son installation 💧\nUn extrait de son témoignage, sans filtre.\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [
+    "/home/claude/espaces/melissa/media/9dbc5a3d77.mp4"
+   ],
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Même vidéo que l'épisode 2, nouvelle légende."
+  },
+  {
+   "id": "n12",
+   "date": "2027-01-12",
+   "type": "Groupes Facebook",
+   "title": "Groupe : la dureté de l'eau selon votre commune",
+   "caption": "Bonjour,\n\nSaviez-vous que la dureté de l'eau varie d'une commune à l'autre dans l'Aube ?\n\nJe suis Mélissa, conseillère Culligan. Si vous vous posez des questions sur le calcaire dans votre eau, indiquez-moi votre commune en commentaire ou en message privé, je vous dis ce qu'il en est d'après les contrôles officiels.",
+   "media": [],
+   "tip": "Envoie-moi les communes demandées : je te prépare les chiffres officiels pour répondre."
+  },
+  {
+   "id": "n13",
+   "date": "2027-01-13",
+   "type": "Carrousel",
+   "title": "À PRODUIRE · FAQ : le bilan gratuit, sans obligation ?",
+   "caption": "« Si je fais le bilan, je suis obligé d'acheter ? » Non 🙂\nVoici comment ça se passe vraiment : la durée, ce que je mesure, ce que je vous explique et ce qui se passe ensuite.\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "Je le crée dès que tu valides les étapes réelles du bilan."
+  },
+  {
+   "id": "n14",
+   "date": "2027-01-14",
+   "type": "Stories",
+   "title": "Mes disponibilités de la semaine",
+   "caption": "Même principe que le 7 janvier, avec tes secteurs et créneaux réels.",
+   "media": [],
+   "tip": "Chaque jeudi."
+  },
+  {
+   "id": "n15",
+   "date": "2027-01-15",
+   "type": "Reel",
+   "title": "À PRODUIRE · Sur le terrain : je teste l'eau chez un client",
+   "caption": "Aujourd'hui, je suis en rendez-vous près de [commune réelle] 💧\nVoilà comment je mesure la dureté de votre eau, en quelques minutes.\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "À filmer pendant un vrai rendez-vous, avec l'accord du client, sans son visage ni son adresse : 3 plans de 5 s (le kit, le test, le résultat)."
+  },
+  {
+   "id": "n16",
+   "date": "2027-01-18",
+   "type": "Reel",
+   "title": "Émilie : et le budget ?",
+   "caption": "Et le budget, dans tout ça ? Émilie répond franchement 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [
+    "/home/claude/espaces/melissa/media/aa4ffe4dbc.mp4"
+   ],
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouvelle légende sur une vidéo déjà publiée."
+  },
+  {
+   "id": "n17",
+   "date": "2027-01-19",
+   "type": "Groupes Facebook",
+   "title": "Groupe : publication de la semaine",
+   "caption": "Reprends un des 3 modèles (présentation, calcaire au quotidien, dureté par commune) ou le modèle « tournée » :\n\nBonjour à tous,\nJe serai sur le secteur de [commune] le [jour] pour plusieurs rendez-vous. Il me reste [nombre réel] créneaux pour un bilan de l'eau gratuit à domicile. Si vous voulez connaître la dureté de votre eau, envoyez-moi un message privé.\nMélissa, conseillère Culligan dans l'Aube.",
+   "media": [],
+   "tip": "Un groupe par semaine, en alternant. Jamais de créneau inventé."
+  },
+  {
+   "id": "n18",
+   "date": "2027-01-20",
+   "type": "Carrousel",
+   "title": "À PRODUIRE · FAQ : combien coûte un adoucisseur ?",
+   "caption": "Combien coûte un adoucisseur ? : la réponse simple 💧\n\n💬 Une question sur votre eau ou un projet d'installation ? Écrivez-moi en message, je vous réponds personnellement.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "Je le crée à partir de tes réponses (questions fréquentes, fourchettes de prix que tu peux donner)."
+  },
+  {
+   "id": "n19",
+   "date": "2027-01-21",
+   "type": "Stories",
+   "title": "Mes disponibilités de la semaine",
+   "caption": "Tes secteurs et créneaux réels, avec le sticker « Message ».",
+   "media": [],
+   "tip": "Chaque jeudi."
+  },
+  {
+   "id": "n20",
+   "date": "2027-01-22",
+   "type": "Reel",
+   "title": "À PRODUIRE · Problème du quotidien : la paroi de douche",
+   "caption": "Vous nettoyez votre paroi de douche et deux jours après, elle ressemble déjà à ça ?\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+  },
+  {
+   "id": "n21",
+   "date": "2027-01-25",
+   "type": "Reel",
+   "title": "Le test du goût",
+   "caption": "Eau du robinet, eau filtrée, eau en bouteille : vous feriez la différence ? 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [
+    "/home/claude/espaces/melissa/media/fe3f7bd39c.mp4"
+   ],
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouvelle légende sur une vidéo déjà publiée."
+  },
+  {
+   "id": "n22",
+   "date": "2027-01-26",
+   "type": "Groupes Facebook",
+   "title": "Groupe : publication de la semaine",
+   "caption": "Reprends un des 3 modèles (présentation, calcaire au quotidien, dureté par commune) ou le modèle « tournée » :\n\nBonjour à tous,\nJe serai sur le secteur de [commune] le [jour] pour plusieurs rendez-vous. Il me reste [nombre réel] créneaux pour un bilan de l'eau gratuit à domicile. Si vous voulez connaître la dureté de votre eau, envoyez-moi un message privé.\nMélissa, conseillère Culligan dans l'Aube.",
+   "media": [],
+   "tip": "Un groupe par semaine, en alternant. Jamais de créneau inventé."
+  },
+  {
+   "id": "n23",
+   "date": "2027-01-27",
+   "type": "Carrousel",
+   "title": "À PRODUIRE · FAQ : place, travaux et entretien",
+   "caption": "Place, travaux et entretien : la réponse simple 💧\n\n💬 Une question sur votre eau ou un projet d'installation ? Écrivez-moi en message, je vous réponds personnellement.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "Je le crée à partir de tes réponses (questions fréquentes, fourchettes de prix que tu peux donner)."
+  },
+  {
+   "id": "n24",
+   "date": "2027-01-28",
+   "type": "Stories",
+   "title": "Mes disponibilités de la semaine",
+   "caption": "Tes secteurs et créneaux réels, avec le sticker « Message ».",
+   "media": [],
+   "tip": "Chaque jeudi."
+  },
+  {
+   "id": "n25",
+   "date": "2027-01-29",
+   "type": "Reel",
+   "title": "À PRODUIRE · Sur le terrain : une installation terminée",
+   "caption": "Voilà à quoi ressemble une installation terminée chez un client de l'Aube 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+  },
+  {
+   "id": "n26",
+   "date": "2027-02-01",
+   "type": "Reel",
+   "title": "Comment on installe un adoucisseur",
+   "caption": "Comment se passe une installation, du début à la fin 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [
+    "/home/claude/espaces/melissa/media/8b240d3084.mp4"
+   ],
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouvelle légende sur une vidéo déjà publiée."
+  },
+  {
+   "id": "n27",
+   "date": "2027-02-02",
+   "type": "Groupes Facebook",
+   "title": "Groupe : publication de la semaine",
+   "caption": "Reprends un des 3 modèles (présentation, calcaire au quotidien, dureté par commune) ou le modèle « tournée » :\n\nBonjour à tous,\nJe serai sur le secteur de [commune] le [jour] pour plusieurs rendez-vous. Il me reste [nombre réel] créneaux pour un bilan de l'eau gratuit à domicile. Si vous voulez connaître la dureté de votre eau, envoyez-moi un message privé.\nMélissa, conseillère Culligan dans l'Aube.",
+   "media": [],
+   "tip": "Un groupe par semaine, en alternant. Jamais de créneau inventé."
+  },
+  {
+   "id": "n28",
+   "date": "2027-02-03",
+   "type": "Carrousel",
+   "title": "À PRODUIRE · Économies : votre budget eau sur un an",
+   "caption": "Votre budget eau sur un an : la réponse simple 💧\n\n💬 Une question sur votre eau ou un projet d'installation ? Écrivez-moi en message, je vous réponds personnellement.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "Je le crée à partir de tes réponses (questions fréquentes, fourchettes de prix que tu peux donner)."
+  },
+  {
+   "id": "n29",
+   "date": "2027-02-04",
+   "type": "Stories",
+   "title": "Mes disponibilités de la semaine",
+   "caption": "Tes secteurs et créneaux réels, avec le sticker « Message ».",
+   "media": [],
+   "tip": "Chaque jeudi."
+  },
+  {
+   "id": "n30",
+   "date": "2027-02-05",
+   "type": "Reel",
+   "title": "À PRODUIRE · Témoignage d'un client de l'Aube",
+   "caption": "[Prénom], équipé(e) depuis [durée], raconte 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+  },
+  {
+   "id": "n31",
+   "date": "2027-02-08",
+   "type": "Carrousel",
+   "title": "Ce que le préfiltre a retenu",
+   "caption": "Voilà ce qu'un préfiltre a retenu en quelques mois chez un client 😮\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "Republication du carrousel du 10 décembre (ses 4 images, dans ton espace)."
+  },
+  {
+   "id": "n32",
+   "date": "2027-02-09",
+   "type": "Groupes Facebook",
+   "title": "Groupe : publication de la semaine",
+   "caption": "Reprends un des 3 modèles (présentation, calcaire au quotidien, dureté par commune) ou le modèle « tournée » :\n\nBonjour à tous,\nJe serai sur le secteur de [commune] le [jour] pour plusieurs rendez-vous. Il me reste [nombre réel] créneaux pour un bilan de l'eau gratuit à domicile. Si vous voulez connaître la dureté de votre eau, envoyez-moi un message privé.\nMélissa, conseillère Culligan dans l'Aube.",
+   "media": [],
+   "tip": "Un groupe par semaine, en alternant. Jamais de créneau inventé."
+  },
+  {
+   "id": "n33",
+   "date": "2027-02-10",
+   "type": "Carrousel",
+   "title": "À PRODUIRE · FAQ : comment savoir si j'en ai besoin ?",
+   "caption": "Comment savoir si j'en ai besoin ? : la réponse simple 💧\n\n💬 Une question sur votre eau ou un projet d'installation ? Écrivez-moi en message, je vous réponds personnellement.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "Je le crée à partir de tes réponses (questions fréquentes, fourchettes de prix que tu peux donner)."
+  },
+  {
+   "id": "n34",
+   "date": "2027-02-11",
+   "type": "Stories",
+   "title": "Mes disponibilités de la semaine",
+   "caption": "Tes secteurs et créneaux réels, avec le sticker « Message ».",
+   "media": [],
+   "tip": "Chaque jeudi."
+  },
+  {
+   "id": "n35",
+   "date": "2027-02-12",
+   "type": "Reel",
+   "title": "À PRODUIRE · Problème du quotidien : la bouilloire",
+   "caption": "Votre bouilloire ressemble à ça après quelques utilisations ?\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
+  },
+  {
+   "id": "n36",
+   "date": "2027-02-15",
+   "type": "Reel",
+   "title": "Émilie : son conseil",
+   "caption": "Son conseil si vous hésitez encore 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [
+    "/home/claude/espaces/melissa/media/d91b5ab227.mp4"
+   ],
+   "tip": "Publie à 18 h 30. Partage le réel en story 1 h après avec le sticker « Message ». Nouvelle légende sur une vidéo déjà publiée."
+  },
+  {
+   "id": "n37",
+   "date": "2027-02-16",
+   "type": "Groupes Facebook",
+   "title": "Groupe : publication de la semaine",
+   "caption": "Reprends un des 3 modèles (présentation, calcaire au quotidien, dureté par commune) ou le modèle « tournée » :\n\nBonjour à tous,\nJe serai sur le secteur de [commune] le [jour] pour plusieurs rendez-vous. Il me reste [nombre réel] créneaux pour un bilan de l'eau gratuit à domicile. Si vous voulez connaître la dureté de votre eau, envoyez-moi un message privé.\nMélissa, conseillère Culligan dans l'Aube.",
+   "media": [],
+   "tip": "Un groupe par semaine, en alternant. Jamais de créneau inventé."
+  },
+  {
+   "id": "n38",
+   "date": "2027-02-17",
+   "type": "Bilan",
+   "title": "Bilan des 60 jours",
+   "caption": "",
+   "media": [],
+   "tip": "On fait le point ensemble : contacts, rendez-vous, contenus et groupes qui ont marché. On ajuste la suite."
+  },
+  {
+   "id": "n39",
+   "date": "2027-02-18",
+   "type": "Stories",
+   "title": "Mes disponibilités de la semaine",
+   "caption": "Tes secteurs et créneaux réels, avec le sticker « Message ».",
+   "media": [],
+   "tip": "Chaque jeudi."
+  },
+  {
+   "id": "n40",
+   "date": "2027-02-19",
+   "type": "Reel",
+   "title": "À PRODUIRE · Comment se passe un bilan (rappel)",
+   "caption": "Vous hésitez à faire tester votre eau ? Voilà comment ça se passe 💧\n\n📍 Vous habitez dans l'Aube ? Je viens faire un bilan gratuit de votre eau chez vous, sans engagement. Envoyez-moi un message ou appelez-moi au 06 27 60 52 92.\n\n#Troyes #Aube #Culligan #adoucisseur #osmoseur",
+   "media": [],
+   "tip": "À filmer par toi au téléphone (10 à 20 s). Je fais le montage et les sous-titres."
   }
  ]
 }
